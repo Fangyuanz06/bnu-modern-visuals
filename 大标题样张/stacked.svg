@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1054" viewBox="0 0 1200 1054" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>离教室越远，步行的比例越低</title>
+<desc>距离在 500 米内时，76% 的人选择步行。超过 2 公里后，步行比例降至 12%。</desc>
+<rect width="1200" height="1054" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">离教室越远，步行的比例越低</text>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">通勤方式占比</text>
+<rect x="780" y="175.68" width="24" height="24" fill="#004EA2" rx="2"/>
+<text x="816" y="197.71" font-size="29" font-weight="400" text-anchor="start" fill="#323538">步行</text>
+<rect x="916" y="175.68" width="24" height="24" fill="#A1C3E3" rx="2"/>
+<text x="952" y="197.71" font-size="29" font-weight="400" text-anchor="start" fill="#323538">骑车</text>
+<rect x="1052" y="175.68" width="24" height="24" fill="#CDD4DA" rx="2"/>
+<text x="1088" y="197.71" font-size="29" font-weight="400" text-anchor="start" fill="#323538">校车</text>
+<text x="231.4" y="313.06" font-size="28" font-weight="400" text-anchor="end" fill="#323538">不超过 500 米</text>
+<rect x="256.4" y="269.87" width="683.7" height="67" fill="#004EA2"/>
+<text x="598.25" y="312.71" font-size="27" font-weight="400" text-anchor="middle" fill="#FFFFFF">76%</text>
+<rect x="940.1" y="269.87" width="143.94" height="67" fill="#A1C3E3"/>
+<text x="1012.06" y="312.71" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">16%</text>
+<rect x="1084.03" y="269.87" width="71.97" height="67" fill="#CDD4DA"/>
+<text x="1120.02" y="312.71" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">8%</text>
+<text x="231.4" y="446.43" font-size="28" font-weight="400" text-anchor="end" fill="#323538">0.5—1 公里</text>
+<rect x="256.4" y="403.24" width="503.78" height="67" fill="#004EA2"/>
+<text x="508.29" y="446.09" font-size="27" font-weight="400" text-anchor="middle" fill="#FFFFFF">56%</text>
+<rect x="760.18" y="403.24" width="287.87" height="67" fill="#A1C3E3"/>
+<text x="904.11" y="446.09" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">32%</text>
+<rect x="1048.05" y="403.24" width="107.95" height="67" fill="#CDD4DA"/>
+<text x="1102.02" y="446.09" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">12%</text>
+<text x="231.4" y="579.81" font-size="28" font-weight="400" text-anchor="end" fill="#323538">1—1.5 公里</text>
+<rect x="256.4" y="536.62" width="368.84" height="67" fill="#004EA2"/>
+<text x="440.82" y="579.46" font-size="27" font-weight="400" text-anchor="middle" fill="#FFFFFF">41%</text>
+<rect x="625.24" y="536.62" width="341.85" height="67" fill="#A1C3E3"/>
+<text x="796.16" y="579.46" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">38%</text>
+<rect x="967.08" y="536.62" width="188.92" height="67" fill="#CDD4DA"/>
+<text x="1061.54" y="579.46" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">21%</text>
+<text x="231.4" y="713.18" font-size="28" font-weight="400" text-anchor="end" fill="#323538">1.5—2 公里</text>
+<rect x="256.4" y="670.0" width="215.9" height="67" fill="#004EA2"/>
+<text x="364.35" y="712.84" font-size="27" font-weight="400" text-anchor="middle" fill="#FFFFFF">24%</text>
+<rect x="472.3" y="670.0" width="359.84" height="67" fill="#A1C3E3"/>
+<text x="652.22" y="712.84" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">40%</text>
+<rect x="832.14" y="670.0" width="323.86" height="67" fill="#CDD4DA"/>
+<text x="994.07" y="712.84" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">36%</text>
+<text x="231.4" y="846.56" font-size="28" font-weight="400" text-anchor="end" fill="#323538">超过 2 公里</text>
+<rect x="256.4" y="803.37" width="107.95" height="67" fill="#004EA2"/>
+<text x="310.38" y="846.21" font-size="27" font-weight="400" text-anchor="middle" fill="#FFFFFF">12%</text>
+<rect x="364.35" y="803.37" width="323.86" height="67" fill="#A1C3E3"/>
+<text x="526.28" y="846.21" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">36%</text>
+<rect x="688.21" y="803.37" width="467.79" height="67" fill="#CDD4DA"/>
+<text x="922.1" y="846.21" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">52%</text>
+<line x1="44" y1="936.56" x2="1156" y2="936.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="980.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　距离分组含上限。每组 100 人，各选一种主要通勤方式。</text>
+<text x="44" y="1018.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　校园通勤调查（模拟数据）</text>
+</svg>

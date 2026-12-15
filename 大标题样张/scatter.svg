@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1354" viewBox="0 0 1200 1354" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>骑车上课，路程和用时的关系</title>
+<desc>同一段距离的用时并不相同。沿着虚线可以看到整体上升的趋势，周围的点则保留了不同骑行之间的差异。</desc>
+<rect width="1200" height="1354" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">骑车上课，路程和用时的关系</text>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">骑车用时（分钟）</text>
+<text x="1156" y="197.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">共 58 个观测</text>
+<line x1="44" y1="221.68" x2="1156" y2="221.68" stroke="#DFE2E5" stroke-width="2.5"/>
+<line x1="110.0" y1="264.68" x2="110.0" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="110.0" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">0</text>
+<line x1="314.4" y1="264.68" x2="314.4" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="314.4" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">1</text>
+<line x1="518.8" y1="264.68" x2="518.8" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="518.8" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">2</text>
+<line x1="723.2" y1="264.68" x2="723.2" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="723.2" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">3</text>
+<line x1="927.6" y1="264.68" x2="927.6" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="927.6" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">4</text>
+<line x1="1132.0" y1="264.68" x2="1132.0" y2="1110.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1132.0" y="1159.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">5</text>
+<line x1="110" y1="1110.56" x2="1132" y2="1110.56" stroke="#323538" stroke-width="3"/>
+<text x="87" y="1120.59" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="110" y1="941.38" x2="1132" y2="941.38" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="951.42" font-size="29" font-weight="400" text-anchor="end" fill="#323538">5</text>
+<line x1="110" y1="772.21" x2="1132" y2="772.21" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="782.24" font-size="29" font-weight="400" text-anchor="end" fill="#323538">10</text>
+<line x1="110" y1="603.03" x2="1132" y2="603.03" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="613.07" font-size="29" font-weight="400" text-anchor="end" fill="#323538">15</text>
+<line x1="110" y1="433.86" x2="1132" y2="433.86" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="443.89" font-size="29" font-weight="400" text-anchor="end" fill="#323538">20</text>
+<line x1="110" y1="264.68" x2="1132" y2="264.68" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="274.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">25</text>
+<text x="621.0" y="1202.59" font-size="29" font-weight="600" text-anchor="middle" fill="#323538">骑行距离（公里）</text>
+<line x1="173.36" y1="973.64" x2="1058.42" y2="398.85" stroke="#64696E" stroke-width="3" stroke-dasharray="10 7"/>
+<circle cx="238.77" cy="866.95" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="860.15" cy="555.66" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="1046.15" cy="342.5" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="545.37" cy="684.24" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="1021.62" cy="379.72" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="557.64" cy="789.13" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="731.38" cy="630.1" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="999.14" cy="450.77" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="355.28" cy="894.01" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="206.07" cy="965.07" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="330.75" cy="910.93" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="201.98" cy="948.15" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="565.81" cy="694.39" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="281.7" cy="883.86" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="257.17" cy="880.48" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="449.3" cy="758.67" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="531.06" cy="772.21" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="964.39" cy="447.39" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="183.58" cy="931.23" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="755.9" cy="670.7" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="986.88" cy="430.47" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="831.53" cy="562.43" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="316.44" cy="944.77" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="308.27" cy="927.85" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="504.49" cy="724.84" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="177.45" cy="954.92" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="1042.06" cy="413.55" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="858.1" cy="477.84" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="898.98" cy="498.14" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="755.9" cy="680.85" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="1058.42" cy="386.49" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="520.84" cy="755.29" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="208.11" cy="914.32" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="494.27" cy="755.29" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="561.72" cy="691.0" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="898.98" cy="582.73" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="173.36" cy="951.53" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="941.91" cy="528.59" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="486.1" cy="833.11" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="193.8" cy="927.85" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="715.02" cy="582.73" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="956.22" cy="403.4" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="717.07" cy="653.78" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="833.58" cy="484.61" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="565.81" cy="704.54" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="526.98" cy="724.84" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="193.8" cy="917.7" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="956.22" cy="423.71" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="688.45" cy="718.07" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="291.92" cy="887.25" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="343.02" cy="856.8" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="655.75" cy="647.02" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="794.74" cy="603.03" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="1025.71" cy="359.42" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="555.59" cy="782.36" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="663.92" cy="613.18" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="798.83" cy="623.33" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<circle cx="228.55" cy="1009.05" r="10" fill="#004EA2" fill-opacity="0.67" stroke="#F4F4F4" stroke-width="2.2"/>
+<line x1="44" y1="1236.56" x2="1156" y2="1236.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1280.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每个点为一趟骑行。虚线为最小二乘拟合，仅覆盖实际观测的距离范围。</text>
+<text x="44" y="1318.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　校园骑行日记（模拟数据）</text>
+</svg>

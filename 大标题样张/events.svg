@@ -1,83 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1314" viewBox="0 0 1200 1314" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
 <title>试读期间的批次识别正确率</title>
 <desc>第 5 周前移查询入口，第 9 周将批次号单列。曲线表示每周正确率的模拟值。</desc>
-<rect width="1200" height="1600" fill="#F4F4F4"/>
-<text x="44" y="96.32" font-size="70" font-weight="900" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">试读期间的批次识别正确率</text>
-<text x="44" y="183.93" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">正确率（%）</text>
-<line x1="44" y1="205.9" x2="1156" y2="205.9" stroke="#181A1C" stroke-width="4"/>
-<rect x="440.67" y="315.9" width="335.67" height="1077.66" fill="#EAF0F8"/>
-<line x1="105.0" y1="315.9" x2="105.0" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="105.0" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第1周</text>
-<line x1="272.83" y1="315.9" x2="272.83" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="272.83" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第3周</text>
-<line x1="440.67" y1="315.9" x2="440.67" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="440.67" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第5周</text>
-<line x1="608.5" y1="315.9" x2="608.5" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="608.5" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第7周</text>
-<line x1="776.33" y1="315.9" x2="776.33" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="776.33" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第9周</text>
-<line x1="944.17" y1="315.9" x2="944.17" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="944.17" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第11周</text>
-<line x1="1112.0" y1="315.9" x2="1112.0" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="1112.0" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第13周</text>
-<line x1="105.0" y1="1393.56" x2="1112.0" y2="1393.56" stroke="#181A1C" stroke-width="2.5"/>
-<text x="86.0" y="1403.59" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
-<line x1="105.0" y1="1178.03" x2="1112.0" y2="1178.03" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="86.0" y="1188.06" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20</text>
-<line x1="105.0" y1="962.5" x2="1112.0" y2="962.5" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="86.0" y="972.53" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
-<line x1="105.0" y1="746.96" x2="1112.0" y2="746.96" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="86.0" y="757.0" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">60</text>
-<line x1="105.0" y1="531.43" x2="1112.0" y2="531.43" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="86.0" y="541.47" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">80</text>
-<line x1="105.0" y1="315.9" x2="1112.0" y2="315.9" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="86.0" y="325.93" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">100</text>
-<text x="440.67" y="260.28" font-size="30" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">前移查询入口</text>
-<rect x="430.67" y="280.9" width="20" height="20" fill="#181A1C"/>
-<line x1="440.67" y1="298.9" x2="440.67" y2="1393.56" stroke="#64696E" stroke-width="2" stroke-dasharray="7 8"/>
-<text x="776.33" y="260.28" font-size="30" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">批次号单列</text>
-<rect x="766.33" y="280.9" width="20" height="20" fill="#181A1C"/>
-<line x1="776.33" y1="298.9" x2="776.33" y2="1393.56" stroke="#64696E" stroke-width="2" stroke-dasharray="7 8"/>
-<circle cx="105.0" cy="1059.49" r="3.5" fill="#004EA2"/>
-<line x1="105.0" y1="1059.49" x2="188.92" y2="1005.6" stroke="#004EA2" stroke-width="7"/>
-<circle cx="188.92" cy="1005.6" r="3.5" fill="#004EA2"/>
-<line x1="188.92" y1="1005.6" x2="272.83" y2="1037.93" stroke="#004EA2" stroke-width="7"/>
-<circle cx="272.83" cy="1037.93" r="3.5" fill="#004EA2"/>
-<line x1="272.83" y1="1037.93" x2="356.75" y2="984.05" stroke="#004EA2" stroke-width="7"/>
-<circle cx="356.75" cy="984.05" r="3.5" fill="#004EA2"/>
-<line x1="356.75" y1="984.05" x2="440.67" y2="843.95" stroke="#004EA2" stroke-width="7"/>
-<circle cx="440.67" cy="843.95" r="3.5" fill="#004EA2"/>
-<line x1="440.67" y1="843.95" x2="524.58" y2="800.85" stroke="#004EA2" stroke-width="7"/>
-<circle cx="524.58" cy="800.85" r="3.5" fill="#004EA2"/>
-<line x1="524.58" y1="800.85" x2="608.5" y2="833.18" stroke="#004EA2" stroke-width="7"/>
-<circle cx="608.5" cy="833.18" r="3.5" fill="#004EA2"/>
-<line x1="608.5" y1="833.18" x2="692.42" y2="779.29" stroke="#004EA2" stroke-width="7"/>
-<circle cx="692.42" cy="779.29" r="3.5" fill="#004EA2"/>
-<line x1="692.42" y1="779.29" x2="776.33" y2="703.86" stroke="#004EA2" stroke-width="7"/>
-<circle cx="776.33" cy="703.86" r="3.5" fill="#004EA2"/>
-<line x1="776.33" y1="703.86" x2="860.25" y2="639.2" stroke="#004EA2" stroke-width="7"/>
-<circle cx="860.25" cy="639.2" r="3.5" fill="#004EA2"/>
-<line x1="860.25" y1="639.2" x2="944.17" y2="660.75" stroke="#004EA2" stroke-width="7"/>
-<circle cx="944.17" cy="660.75" r="3.5" fill="#004EA2"/>
-<line x1="944.17" y1="660.75" x2="1028.08" y2="574.54" stroke="#004EA2" stroke-width="7"/>
-<circle cx="1028.08" cy="574.54" r="3.5" fill="#004EA2"/>
-<line x1="1028.08" y1="574.54" x2="1112.0" y2="509.88" stroke="#004EA2" stroke-width="7"/>
-<circle cx="1112.0" cy="509.88" r="3.5" fill="#004EA2"/>
-<circle cx="1112.0" cy="509.88" r="10" fill="#004EA2"/>
-<circle cx="105.0" cy="1059.49" r="6" fill="#004EA2"/>
-<circle cx="188.92" cy="1005.6" r="6" fill="#004EA2"/>
-<circle cx="272.83" cy="1037.93" r="6" fill="#004EA2"/>
-<circle cx="356.75" cy="984.05" r="6" fill="#004EA2"/>
-<circle cx="440.67" cy="843.95" r="6" fill="#004EA2"/>
-<circle cx="524.58" cy="800.85" r="6" fill="#004EA2"/>
-<circle cx="608.5" cy="833.18" r="6" fill="#004EA2"/>
-<circle cx="692.42" cy="779.29" r="6" fill="#004EA2"/>
-<circle cx="776.33" cy="703.86" r="6" fill="#004EA2"/>
-<circle cx="860.25" cy="639.2" r="6" fill="#004EA2"/>
-<circle cx="944.17" cy="660.75" r="6" fill="#004EA2"/>
-<circle cx="1028.08" cy="574.54" r="6" fill="#004EA2"/>
-<circle cx="1112.0" cy="509.88" r="6" fill="#004EA2"/>
-<line x1="44" y1="1482.56" x2="1156" y2="1482.56" stroke="#181A1C" stroke-width="2"/>
-<text x="44" y="1526.56" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　每周独立试读 100 人，虚线标记改版时间。时间先后不能说明因果。</text>
-<text x="44" y="1564.78" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+<rect width="1200" height="1314" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">试读期间的批次识别正确率</text>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">正确率（%）</text>
+<rect x="440.67" y="329.68" width="335.67" height="777.88" fill="#EAF0F8"/>
+<line x1="105.0" y1="329.68" x2="105.0" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="105.0" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第1周</text>
+<line x1="272.83" y1="329.68" x2="272.83" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="272.83" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第3周</text>
+<line x1="440.67" y1="329.68" x2="440.67" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="440.67" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第5周</text>
+<line x1="608.5" y1="329.68" x2="608.5" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="608.5" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第7周</text>
+<line x1="776.33" y1="329.68" x2="776.33" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="776.33" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第9周</text>
+<line x1="944.17" y1="329.68" x2="944.17" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="944.17" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第11周</text>
+<line x1="1112.0" y1="329.68" x2="1112.0" y2="1107.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1112.0" y="1160.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">第13周</text>
+<line x1="105.0" y1="1107.56" x2="1112.0" y2="1107.56" stroke="#323538" stroke-width="2.5"/>
+<text x="86.0" y="1117.59" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="105.0" y1="951.98" x2="1112.0" y2="951.98" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="86.0" y="962.02" font-size="29" font-weight="400" text-anchor="end" fill="#323538">20</text>
+<line x1="105.0" y1="796.41" x2="1112.0" y2="796.41" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="86.0" y="806.44" font-size="29" font-weight="400" text-anchor="end" fill="#323538">40</text>
+<line x1="105.0" y1="640.83" x2="1112.0" y2="640.83" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="86.0" y="650.87" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<line x1="105.0" y1="485.26" x2="1112.0" y2="485.26" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="86.0" y="495.29" font-size="29" font-weight="400" text-anchor="end" fill="#323538">80</text>
+<line x1="105.0" y1="329.68" x2="1112.0" y2="329.68" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="86.0" y="339.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">100</text>
+<text x="440.67" y="273.37" font-size="28" font-weight="500" text-anchor="middle" fill="#323538">前移查询入口</text>
+<rect x="432.67" y="296.68" width="16" height="16" fill="#323538"/>
+<line x1="440.67" y1="312.68" x2="440.67" y2="1107.56" stroke="#64696E" stroke-width="2" stroke-dasharray="7 8"/>
+<text x="776.33" y="273.37" font-size="28" font-weight="500" text-anchor="middle" fill="#323538">批次号单列</text>
+<rect x="768.33" y="296.68" width="16" height="16" fill="#323538"/>
+<line x1="776.33" y1="312.68" x2="776.33" y2="1107.56" stroke="#64696E" stroke-width="2" stroke-dasharray="7 8"/>
+<circle cx="105.0" cy="866.42" r="2.5" fill="#004EA2"/>
+<line x1="105.0" y1="866.42" x2="188.92" y2="827.52" stroke="#004EA2" stroke-width="5"/>
+<circle cx="188.92" cy="827.52" r="2.5" fill="#004EA2"/>
+<line x1="188.92" y1="827.52" x2="272.83" y2="850.86" stroke="#004EA2" stroke-width="5"/>
+<circle cx="272.83" cy="850.86" r="2.5" fill="#004EA2"/>
+<line x1="272.83" y1="850.86" x2="356.75" y2="811.97" stroke="#004EA2" stroke-width="5"/>
+<circle cx="356.75" cy="811.97" r="2.5" fill="#004EA2"/>
+<line x1="356.75" y1="811.97" x2="440.67" y2="710.84" stroke="#004EA2" stroke-width="5"/>
+<circle cx="440.67" cy="710.84" r="2.5" fill="#004EA2"/>
+<line x1="440.67" y1="710.84" x2="524.58" y2="679.73" stroke="#004EA2" stroke-width="5"/>
+<circle cx="524.58" cy="679.73" r="2.5" fill="#004EA2"/>
+<line x1="524.58" y1="679.73" x2="608.5" y2="703.06" stroke="#004EA2" stroke-width="5"/>
+<circle cx="608.5" cy="703.06" r="2.5" fill="#004EA2"/>
+<line x1="608.5" y1="703.06" x2="692.42" y2="664.17" stroke="#004EA2" stroke-width="5"/>
+<circle cx="692.42" cy="664.17" r="2.5" fill="#004EA2"/>
+<line x1="692.42" y1="664.17" x2="776.33" y2="609.72" stroke="#004EA2" stroke-width="5"/>
+<circle cx="776.33" cy="609.72" r="2.5" fill="#004EA2"/>
+<line x1="776.33" y1="609.72" x2="860.25" y2="563.04" stroke="#004EA2" stroke-width="5"/>
+<circle cx="860.25" cy="563.04" r="2.5" fill="#004EA2"/>
+<line x1="860.25" y1="563.04" x2="944.17" y2="578.6" stroke="#004EA2" stroke-width="5"/>
+<circle cx="944.17" cy="578.6" r="2.5" fill="#004EA2"/>
+<line x1="944.17" y1="578.6" x2="1028.08" y2="516.37" stroke="#004EA2" stroke-width="5"/>
+<circle cx="1028.08" cy="516.37" r="2.5" fill="#004EA2"/>
+<line x1="1028.08" y1="516.37" x2="1112.0" y2="469.7" stroke="#004EA2" stroke-width="5"/>
+<circle cx="1112.0" cy="469.7" r="2.5" fill="#004EA2"/>
+<circle cx="1112.0" cy="469.7" r="10" fill="#004EA2"/>
+<circle cx="105.0" cy="866.42" r="5" fill="#004EA2"/>
+<line x1="44" y1="1196.56" x2="1156" y2="1196.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1240.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每周独立试读 100 人，虚线标记改版时间。时间先后不能说明因果。</text>
+<text x="44" y="1278.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　模拟数据，仅供排版演示</text>
 </svg>

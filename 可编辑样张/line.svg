@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="982" viewBox="0 0 1200 982" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>周六的到馆高峰比周三晚六小时</title>
+<desc>周三的峰值出现在 9 时，周六的峰值出现在 15 时。两条线各有一次午间回落。</desc>
+<rect width="1200" height="982" fill="#F4F4F4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">每小时入馆人数（人）</text>
+<rect x="916" y="29" width="24" height="24" fill="#004EA2" rx="2"/>
+<text x="952" y="51.03" font-size="29" font-weight="400" text-anchor="start" fill="#323538">周六</text>
+<rect x="1052" y="29" width="24" height="24" fill="#006E69" rx="2"/>
+<text x="1088" y="51.03" font-size="29" font-weight="400" text-anchor="start" fill="#323538">周三</text>
+<line x1="118.81" y1="122" x2="118.81" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="118.81" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">8时</text>
+<line x1="260.41" y1="122" x2="260.41" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="260.41" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">10时</text>
+<line x1="402.01" y1="122" x2="402.01" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="402.01" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12时</text>
+<line x1="543.61" y1="122" x2="543.61" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="543.61" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">14时</text>
+<line x1="685.2" y1="122" x2="685.2" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="685.2" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">16时</text>
+<line x1="826.8" y1="122" x2="826.8" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="826.8" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">18时</text>
+<line x1="968.4" y1="122" x2="968.4" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="968.4" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">20时</text>
+<line x1="1110.0" y1="122" x2="1110.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1110.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">22时</text>
+<line x1="118.81" y1="775.0" x2="1110.0" y2="775.0" stroke="#323538" stroke-width="2.5"/>
+<text x="99.81" y="785.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="118.81" y1="644.4" x2="1110.0" y2="644.4" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="654.43" font-size="29" font-weight="400" text-anchor="end" fill="#323538">30</text>
+<line x1="118.81" y1="513.8" x2="1110.0" y2="513.8" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="523.83" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<line x1="118.81" y1="383.2" x2="1110.0" y2="383.2" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="393.23" font-size="29" font-weight="400" text-anchor="end" fill="#323538">90</text>
+<line x1="118.81" y1="252.6" x2="1110.0" y2="252.6" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="262.63" font-size="29" font-weight="400" text-anchor="end" fill="#323538">120</text>
+<line x1="118.81" y1="122.0" x2="1110.0" y2="122.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="132.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">150</text>
+<path d="M118.810 352.727 L189.609 213.420 L260.409 291.780 L331.208 404.967 L402.007 618.280 L472.806 470.267 L543.606 391.907 L614.405 383.200 L685.204 439.793 L756.004 548.627 L826.803 422.380 L897.602 361.433 L968.401 387.553 L1039.201 592.160 L1110.000 722.760" fill="none" stroke="#006E69" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="15 7"/>
+<circle cx="118.81" cy="352.73" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="189.61" cy="213.42" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="260.41" cy="291.78" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="331.21" cy="404.97" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="402.01" cy="618.28" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="472.81" cy="470.27" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="543.61" cy="391.91" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="614.4" cy="383.2" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="685.2" cy="439.79" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="756.0" cy="548.63" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="826.8" cy="422.38" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="897.6" cy="361.43" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="968.4" cy="387.55" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1039.2" cy="592.16" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1110.0" cy="722.76" r="8" fill="#006E69" stroke="#F4F4F4" stroke-width="2"/>
+<path d="M118.810 674.873 L189.609 539.920 L260.409 370.140 L331.208 418.027 L402.007 579.100 L472.806 422.380 L543.606 239.540 L614.405 174.240 L685.204 235.187 L756.004 418.027 L826.803 522.507 L897.602 426.733 L968.401 531.213 L1039.201 640.047 L1110.000 735.820" fill="none" stroke="#004EA2" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="118.81" cy="674.87" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="189.61" cy="539.92" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="260.41" cy="370.14" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="331.21" cy="418.03" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="402.01" cy="579.1" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="472.81" cy="422.38" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="543.61" cy="239.54" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="614.4" cy="174.24" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="685.2" cy="235.19" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="756.0" cy="418.03" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="826.8" cy="522.51" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="897.6" cy="426.73" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="968.4" cy="531.21" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1039.2" cy="640.05" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1110.0" cy="735.82" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<line x1="44" y1="864" x2="1156" y2="864" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="908.0" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　比较同一周的周三与周六。标签为每个整点开始的一小时。</text>
+<text x="44" y="946.22" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　图书馆闸机记录（模拟数据）</text>
+</svg>

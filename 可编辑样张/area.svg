@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="982" viewBox="0 0 1200 982" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>午餐排队，12 时 20 分人最多</title>
+<desc>12 时 20 分有 56 人在排队，随后半小时内降到 18 人。</desc>
+<rect width="1200" height="982" fill="#F4F4F4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">正在排队的人数（人）</text>
+<line x1="108.0" y1="122" x2="108.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="108.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">11:20</text>
+<line x1="275.0" y1="122" x2="275.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="275.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">11:40</text>
+<line x1="442.0" y1="122" x2="442.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="442.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12:00</text>
+<line x1="609.0" y1="122" x2="609.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="609.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12:20</text>
+<line x1="776.0" y1="122" x2="776.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="776.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12:40</text>
+<line x1="943.0" y1="122" x2="943.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="943.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">13:00</text>
+<line x1="1110.0" y1="122" x2="1110.0" y2="775" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1110.0" y="828.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">13:20</text>
+<line x1="108.0" y1="775.0" x2="1110.0" y2="775.0" stroke="#323538" stroke-width="2.5"/>
+<text x="89.0" y="785.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="108.0" y1="666.17" x2="1110.0" y2="666.17" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="676.2" font-size="29" font-weight="400" text-anchor="end" fill="#323538">10</text>
+<line x1="108.0" y1="557.33" x2="1110.0" y2="557.33" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="567.37" font-size="29" font-weight="400" text-anchor="end" fill="#323538">20</text>
+<line x1="108.0" y1="448.5" x2="1110.0" y2="448.5" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="458.53" font-size="29" font-weight="400" text-anchor="end" fill="#323538">30</text>
+<line x1="108.0" y1="339.67" x2="1110.0" y2="339.67" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="349.7" font-size="29" font-weight="400" text-anchor="end" fill="#323538">40</text>
+<line x1="108.0" y1="230.83" x2="1110.0" y2="230.83" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="240.87" font-size="29" font-weight="400" text-anchor="end" fill="#323538">50</text>
+<line x1="108.0" y1="122.0" x2="1110.0" y2="122.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="89.0" y="132.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<path d="M108.000 764.117 L191.500 742.350 L275.000 698.817 L358.500 600.867 L442.000 502.917 L525.500 241.717 L609.000 165.533 L692.500 219.950 L776.000 426.733 L859.500 579.100 L943.000 655.283 L1026.500 731.467 L1110.000 764.117 V775 H108.0 Z" fill="#D9E7F6" fill-opacity="0.78"/>
+<path d="M108.000 764.117 L191.500 742.350 L275.000 698.817 L358.500 600.867 L442.000 502.917 L525.500 241.717 L609.000 165.533 L692.500 219.950 L776.000 426.733 L859.500 579.100 L943.000 655.283 L1026.500 731.467 L1110.000 764.117" fill="none" stroke="#004EA2" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108.0" cy="764.12" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="191.5" cy="742.35" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="275.0" cy="698.82" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="358.5" cy="600.87" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="442.0" cy="502.92" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="525.5" cy="241.72" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="609.0" cy="165.53" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="692.5" cy="219.95" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="776.0" cy="426.73" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="859.5" cy="579.1" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="943.0" cy="655.28" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1026.5" cy="731.47" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<circle cx="1110.0" cy="764.12" r="10" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
+<text x="609.0" y="140.95" font-size="33" font-weight="600" text-anchor="middle" fill="#004EA2" stroke="#F4F4F4" stroke-width="6" stroke-linejoin="round" paint-order="stroke">56</text>
+<line x1="44" y1="864" x2="1156" y2="864" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="908.0" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每 10 分钟记录一次同一窗口的排队人数。阴影表现排队人数随时间的变化。</text>
+<text x="44" y="946.22" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　食堂窗口观察（模拟数据）</text>
+</svg>

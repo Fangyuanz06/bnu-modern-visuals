@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1012" viewBox="0 0 1200 1012" role="img" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1012" viewBox="0 0 1200 1012" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
 <title>20 秒内，多少人完成查找？</title>
 <desc>蓝线是召回批次，灰线是受托厂商。每个台阶对应一个或多个相同的完成时间。</desc>
 <rect width="1200" height="1012" fill="#F4F4F4"/>
-<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">累计完成比例（%）</text>
-<rect x="635" y="31" width="20" height="20" fill="#F4F4F4" stroke="#181A1C" stroke-width="3.5"/>
-<text x="671" y="51.03" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">受托厂商</text>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">累计完成比例（%）</text>
+<rect x="635" y="31" width="20" height="20" fill="#F4F4F4" stroke="#323538" stroke-width="3.5"/>
+<text x="671" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">受托厂商</text>
 <circle cx="923" cy="41" r="11" fill="#004EA2"/>
-<text x="949" y="51.03" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">召回批次</text>
-<line x1="44" y1="75" x2="1156" y2="75" stroke="#181A1C" stroke-width="4"/>
-<line x1="122.81" y1="118" x2="122.81" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="122.81" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
-<line x1="266.98" y1="118" x2="266.98" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="266.98" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">10</text>
-<line x1="411.15" y1="118" x2="411.15" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="411.15" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20</text>
-<line x1="555.32" y1="118" x2="555.32" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="555.32" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">30</text>
-<line x1="699.49" y1="118" x2="699.49" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="699.49" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
-<line x1="843.66" y1="118" x2="843.66" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="843.66" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">50</text>
-<line x1="987.83" y1="118" x2="987.83" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="987.83" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">60</text>
-<line x1="1132.0" y1="118" x2="1132.0" y2="768" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="1132.0" y="817.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">70</text>
-<line x1="122.81" y1="768.0" x2="1132" y2="768.0" stroke="#181A1C" stroke-width="3"/>
-<text x="99.81" y="778.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
-<line x1="122.81" y1="638.0" x2="1132" y2="638.0" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="99.81" y="648.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20</text>
-<line x1="122.81" y1="508.0" x2="1132" y2="508.0" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="99.81" y="518.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
-<line x1="122.81" y1="378.0" x2="1132" y2="378.0" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="99.81" y="388.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">60</text>
-<line x1="122.81" y1="248.0" x2="1132" y2="248.0" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="99.81" y="258.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">80</text>
-<line x1="122.81" y1="118.0" x2="1132" y2="118.0" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="99.81" y="128.03" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">100</text>
-<text x="627.4" y="860.03" font-size="29" font-weight="600" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">查找用时（秒）</text>
-<line x1="411.15" y1="118" x2="411.15" y2="768" stroke="#181A1C" stroke-width="3.0" stroke-dasharray="8 7"/>
+<text x="949" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#004EA2">召回批次</text>
+<line x1="44" y1="75" x2="1156" y2="75" stroke="#DFE2E5" stroke-width="2.5"/>
+<line x1="122.81" y1="118" x2="122.81" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="122.81" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">0</text>
+<line x1="266.98" y1="118" x2="266.98" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="266.98" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">10</text>
+<line x1="411.15" y1="118" x2="411.15" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="411.15" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">20</text>
+<line x1="555.32" y1="118" x2="555.32" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="555.32" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">30</text>
+<line x1="699.49" y1="118" x2="699.49" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="699.49" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">40</text>
+<line x1="843.66" y1="118" x2="843.66" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="843.66" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">50</text>
+<line x1="987.83" y1="118" x2="987.83" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="987.83" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">60</text>
+<line x1="1132.0" y1="118" x2="1132.0" y2="768" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1132.0" y="817.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">70</text>
+<line x1="122.81" y1="768.0" x2="1132" y2="768.0" stroke="#323538" stroke-width="3"/>
+<text x="99.81" y="778.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="122.81" y1="638.0" x2="1132" y2="638.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="648.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">20</text>
+<line x1="122.81" y1="508.0" x2="1132" y2="508.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="518.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">40</text>
+<line x1="122.81" y1="378.0" x2="1132" y2="378.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="388.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<line x1="122.81" y1="248.0" x2="1132" y2="248.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="258.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">80</text>
+<line x1="122.81" y1="118.0" x2="1132" y2="118.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="99.81" y="128.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">100</text>
+<text x="627.4" y="860.03" font-size="29" font-weight="600" text-anchor="middle" fill="#323538">查找用时（秒）</text>
+<line x1="411.15" y1="118" x2="411.15" y2="768" stroke="#323538" stroke-width="3.0" stroke-dasharray="8 7"/>
 <path d="M122.81 768.00 H236.70 V759.88 H268.42 V751.75 H281.40 V743.62 H284.28 V735.50 H285.72 V727.38 H287.16 V719.25 H292.93 V711.12 H295.81 V703.00 H297.26 V686.75 H304.46 V678.62 H305.91 V670.50 H308.79 V662.38 H310.23 V654.25 H314.56 V646.12 H317.44 V638.00 H318.88 V621.75 H320.32 V613.62 H324.65 V597.38 H326.09 V589.25 H328.97 V581.12 H331.86 V573.00 H343.39 V564.88 H344.83 V556.75 H346.27 V540.50 H347.72 V532.38 H352.04 V524.25 H353.48 V516.12 H359.25 V508.00 H362.13 V491.75 H365.02 V483.62 H366.46 V467.38 H367.90 V443.00 H376.55 V434.88 H379.43 V426.75 H383.76 V418.62 H388.08 V410.50 H396.73 V402.38 H406.82 V394.25 H408.27 V369.88 H409.71 V361.75 H411.15 V353.62 H414.03 V345.50 H416.92 V337.38 H419.80 V313.00 H438.54 V304.88 H439.98 V296.75 H451.52 V288.62 H452.96 V280.50 H454.40 V272.38 H455.84 V264.25 H467.38 V256.12 H468.82 V248.00 H478.91 V239.88 H503.42 V231.75 H509.19 V223.62 H516.39 V215.50 H532.25 V207.38 H540.90 V199.25 H553.88 V191.12 H558.20 V183.00 H559.65 V174.88 H561.09 V166.75 H565.41 V158.62 H589.92 V150.50 H594.25 V142.38 H614.43 V134.25 H627.40 V126.12 H682.19 V118.00 H1132.00" fill="none" stroke="#64696E" stroke-width="4.5"/>
-<path d="M122.81 768.00 H235.26 V759.88 H239.59 V751.75 H249.68 V743.62 H258.33 V735.50 H264.10 V727.38 H279.96 V719.25 H295.81 V711.12 H303.02 V703.00 H308.79 V694.88 H311.67 V686.75 H314.56 V678.62 H316.00 V670.50 H317.44 V654.25 H326.09 V646.12 H327.53 V638.00 H328.97 V629.88 H333.30 V613.62 H340.51 V605.50 H344.83 V597.38 H346.27 V589.25 H357.81 V573.00 H366.46 V564.88 H367.90 V556.75 H370.78 V548.62 H377.99 V532.38 H380.87 V524.25 H385.20 V508.00 H390.97 V499.88 H393.85 V491.75 H401.06 V483.62 H402.50 V475.50 H405.38 V459.25 H406.82 V451.12 H412.59 V443.00 H414.03 V434.88 H421.24 V426.75 H422.68 V418.62 H428.45 V410.50 H437.10 V402.38 H447.19 V394.25 H450.08 V386.12 H455.84 V378.00 H460.17 V369.88 H477.47 V361.75 H487.56 V353.62 H491.89 V345.50 H493.33 V337.38 H497.65 V329.25 H510.63 V313.00 H512.07 V304.88 H516.39 V296.75 H517.84 V288.62 H520.72 V280.50 H529.37 V272.38 H535.14 V264.25 H552.44 V248.00 H561.09 V239.88 H566.85 V231.75 H576.95 V223.62 H581.27 V215.50 H589.92 V207.38 H597.13 V199.25 H598.57 V191.12 H610.10 V183.00 H615.87 V174.88 H656.24 V166.75 H689.40 V158.62 H695.16 V150.50 H705.26 V142.38 H774.46 V134.25 H924.40 V126.12 H1062.80 V118.00 H1132.00" fill="none" stroke="#004EA2" stroke-width="7"/>
+<path d="M122.81 768.00 H235.26 V759.88 H239.59 V751.75 H249.68 V743.62 H258.33 V735.50 H264.10 V727.38 H279.96 V719.25 H295.81 V711.12 H303.02 V703.00 H308.79 V694.88 H311.67 V686.75 H314.56 V678.62 H316.00 V670.50 H317.44 V654.25 H326.09 V646.12 H327.53 V638.00 H328.97 V629.88 H333.30 V613.62 H340.51 V605.50 H344.83 V597.38 H346.27 V589.25 H357.81 V573.00 H366.46 V564.88 H367.90 V556.75 H370.78 V548.62 H377.99 V532.38 H380.87 V524.25 H385.20 V508.00 H390.97 V499.88 H393.85 V491.75 H401.06 V483.62 H402.50 V475.50 H405.38 V459.25 H406.82 V451.12 H412.59 V443.00 H414.03 V434.88 H421.24 V426.75 H422.68 V418.62 H428.45 V410.50 H437.10 V402.38 H447.19 V394.25 H450.08 V386.12 H455.84 V378.00 H460.17 V369.88 H477.47 V361.75 H487.56 V353.62 H491.89 V345.50 H493.33 V337.38 H497.65 V329.25 H510.63 V313.00 H512.07 V304.88 H516.39 V296.75 H517.84 V288.62 H520.72 V280.50 H529.37 V272.38 H535.14 V264.25 H552.44 V248.00 H561.09 V239.88 H566.85 V231.75 H576.95 V223.62 H581.27 V215.50 H589.92 V207.38 H597.13 V199.25 H598.57 V191.12 H610.10 V183.00 H615.87 V174.88 H656.24 V166.75 H689.40 V158.62 H695.16 V150.50 H705.26 V142.38 H774.46 V134.25 H924.40 V126.12 H1062.80 V118.00 H1132.00" fill="none" stroke="#004EA2" stroke-width="5"/>
 <line x1="411.15" y1="451.12" x2="451.15" y2="499.12" stroke="#004EA2" stroke-width="2.5"/>
-<text x="465.15" y="512.62" font-size="39" font-weight="800" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">48.75%</text>
-<line x1="411.15" y1="353.62" x2="371.15" y2="305.62" stroke="#181A1C" stroke-width="2.5"/>
-<text x="357.15" y="319.12" font-size="39" font-weight="800" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">63.75%</text>
-<rect x="399.15" y="341.62" width="24" height="24" fill="#F4F4F4" stroke="#181A1C" stroke-width="3.5"/>
+<text x="465.15" y="510.89" font-size="34" font-weight="800" text-anchor="start" fill="#004EA2">48.75%</text>
+<line x1="411.15" y1="353.62" x2="371.15" y2="305.62" stroke="#323538" stroke-width="2.5"/>
+<text x="357.15" y="317.39" font-size="34" font-weight="800" text-anchor="end" fill="#323538">63.75%</text>
+<rect x="399.15" y="341.62" width="24" height="24" fill="#F4F4F4" stroke="#323538" stroke-width="3.5"/>
 <circle cx="411.15" cy="451.12" r="12" fill="#004EA2" stroke="#F4F4F4" stroke-width="2"/>
-<line x1="44" y1="894" x2="1156" y2="894" stroke="#181A1C" stroke-width="2"/>
-<text x="44" y="938.0" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　每项 80 次。竖线标出 20 秒内的完成比例，相同用时合并为一级。</text>
-<text x="44" y="976.22" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+<line x1="44" y1="894" x2="1156" y2="894" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="938.0" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每项 80 次。竖线标出 20 秒内的完成比例，相同用时合并为一级。</text>
+<text x="44" y="976.22" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　模拟数据，仅供排版演示</text>
 </svg>

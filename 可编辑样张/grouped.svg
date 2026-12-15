@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="991" viewBox="0 0 1200 991" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>延时开放后
+晚间到馆人数上升</title>
+<desc>18 时以后到馆的日均人数从 42 人增至 87 人，增加 45 人。上午两个时段变化较小。</desc>
+<rect width="1200" height="991" fill="#F4F4F4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">日均到馆人数（人）</text>
+<rect x="858" y="29" width="24" height="24" fill="#AFBBC6" rx="2"/>
+<text x="894" y="51.03" font-size="29" font-weight="400" text-anchor="start" fill="#323538">调整前</text>
+<rect x="1023" y="29" width="24" height="24" fill="#004EA2" rx="2"/>
+<text x="1059" y="51.03" font-size="29" font-weight="400" text-anchor="start" fill="#323538">调整后</text>
+<line x1="114.81" y1="783.0" x2="1135" y2="783.0" stroke="#656A70" stroke-width="2.5"/>
+<text x="96.81" y="793.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">0</text>
+<line x1="114.81" y1="652.6" x2="1135" y2="652.6" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="96.81" y="662.63" font-size="29" font-weight="400" text-anchor="end" fill="#323538">30</text>
+<line x1="114.81" y1="522.2" x2="1135" y2="522.2" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="96.81" y="532.23" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<line x1="114.81" y1="391.8" x2="1135" y2="391.8" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="96.81" y="401.83" font-size="29" font-weight="400" text-anchor="end" fill="#323538">90</text>
+<line x1="114.81" y1="261.4" x2="1135" y2="261.4" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="96.81" y="271.43" font-size="29" font-weight="400" text-anchor="end" fill="#323538">120</text>
+<line x1="114.81" y1="131.0" x2="1135" y2="131.0" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="96.81" y="141.03" font-size="29" font-weight="400" text-anchor="end" fill="#323538">150</text>
+<text x="199.83" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">8—10 时</text>
+<rect x="137.03" y="470.04" width="58.43" height="312.96" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="166.24" y="449.38" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">72</text>
+<rect x="204.19" y="452.65" width="58.43" height="330.35" fill="#004EA2" fill-opacity="0.84"/>
+<text x="233.41" y="432.0" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">76</text>
+<text x="369.86" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">10—12 时</text>
+<rect x="307.06" y="343.99" width="58.43" height="439.01" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="336.28" y="323.33" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">101</text>
+<rect x="374.22" y="352.68" width="58.43" height="430.32" fill="#004EA2" fill-opacity="0.84"/>
+<text x="403.44" y="332.02" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">99</text>
+<text x="539.89" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12—14 时</text>
+<rect x="477.09" y="530.89" width="58.43" height="252.11" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="506.31" y="510.24" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">58</text>
+<rect x="544.25" y="517.85" width="58.43" height="265.15" fill="#004EA2" fill-opacity="0.84"/>
+<text x="573.47" y="497.2" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">61</text>
+<text x="709.92" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">14—16 时</text>
+<rect x="647.12" y="274.44" width="58.43" height="508.56" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="676.34" y="253.78" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">117</text>
+<rect x="714.29" y="235.32" width="58.43" height="547.68" fill="#004EA2" fill-opacity="0.84"/>
+<text x="743.5" y="214.66" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">126</text>
+<text x="879.95" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">16—18 时</text>
+<rect x="817.16" y="413.53" width="58.43" height="369.47" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="846.37" y="392.88" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">85</text>
+<rect x="884.32" y="361.37" width="58.43" height="421.63" fill="#004EA2" fill-opacity="0.84"/>
+<text x="913.53" y="340.72" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">97</text>
+<text x="1049.98" y="835.03" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">18 时后</text>
+<rect x="987.19" y="600.44" width="58.43" height="182.56" fill="#AFBBC6" fill-opacity="0.84"/>
+<text x="1016.4" y="579.78" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">42</text>
+<rect x="1054.35" y="404.84" width="58.43" height="378.16" fill="#004EA2" fill-opacity="0.84"/>
+<text x="1083.57" y="384.18" font-size="27" font-weight="400" text-anchor="middle" fill="#323538">87</text>
+<line x1="44" y1="873" x2="1156" y2="873" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="917.0" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　各取连续五个工作日，按首次入馆时刻归组。</text>
+<text x="44" y="955.22" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　图书馆进馆记录（模拟数据）</text>
+</svg>

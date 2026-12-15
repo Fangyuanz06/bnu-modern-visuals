@@ -1,73 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" lang="zh-CN">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1272" viewBox="0 0 1200 1272" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
 <title>两版标签的正确率相差多少？</title>
 <desc>点是两组正确率之差，线段是各题差值的 95% 置信区间。零表示无差异。</desc>
-<rect width="1200" height="1600" fill="#F4F4F4"/>
-<text x="44" y="96.32" font-size="70" font-weight="900" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">两版标签的正确率相差多少？</text>
-<line x1="44" y1="207.9" x2="1156" y2="207.9" stroke="#181A1C" stroke-width="4"/>
-<text x="44" y="183.93" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">数字版减纸质版（百分点）</text>
-<text x="1156" y="183.93" font-size="29" font-weight="600" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">差值</text>
-<line x1="208" y1="313.95" x2="1036" y2="313.95" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="482.04" x2="1036" y2="482.04" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="650.14" x2="1036" y2="650.14" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="818.23" x2="1036" y2="818.23" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="986.32" x2="1036" y2="986.32" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="1154.42" x2="1036" y2="1154.42" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208" y1="1322.51" x2="1036" y2="1322.51" stroke="#DADDE0" stroke-width="1.8"/>
-<line x1="208.0" y1="229.9" x2="208.0" y2="1406.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="208.0" y="1455.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">−10</text>
-<line x1="373.6" y1="229.9" x2="373.6" y2="1406.56" stroke="#656A70" stroke-width="2.5" stroke-dasharray="9 7"/>
-<text x="373.6" y="1455.59" font-size="29" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
-<line x1="539.2" y1="229.9" x2="539.2" y2="1406.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="539.2" y="1455.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">10</text>
-<line x1="704.8" y1="229.9" x2="704.8" y2="1406.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="704.8" y="1455.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20</text>
-<line x1="870.4" y1="229.9" x2="870.4" y2="1406.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="870.4" y="1455.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">30</text>
-<line x1="1036.0" y1="229.9" x2="1036.0" y2="1406.56" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="1036.0" y="1455.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
-<text x="174" y="324.67" font-size="31" font-weight="700" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">召回批次</text>
-<line x1="668.37" y1="313.95" x2="873.71" y2="313.95" stroke="#004EA2" stroke-width="5"/>
-<line x1="668.37" y1="301.95" x2="668.37" y2="325.95" stroke="#004EA2" stroke-width="3"/>
-<line x1="873.71" y1="301.95" x2="873.71" y2="325.95" stroke="#004EA2" stroke-width="3"/>
-<circle cx="771.04" cy="313.95" r="17" fill="#004EA2"/>
-<text x="1156" y="326.06" font-size="35" font-weight="800" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">+24</text>
-<text x="174" y="492.77" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">受托厂商</text>
-<line x1="534.23" y1="482.04" x2="742.89" y2="482.04" stroke="#64696E" stroke-width="5"/>
-<line x1="534.23" y1="470.04" x2="534.23" y2="494.04" stroke="#64696E" stroke-width="3"/>
-<line x1="742.89" y1="470.04" x2="742.89" y2="494.04" stroke="#64696E" stroke-width="3"/>
-<circle cx="638.56" cy="482.04" r="11" fill="#181A1C"/>
-<text x="1156" y="494.15" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">+16</text>
-<text x="174" y="660.86" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">委托方</text>
-<line x1="469.65" y1="650.14" x2="674.99" y2="650.14" stroke="#64696E" stroke-width="5"/>
-<line x1="469.65" y1="638.14" x2="469.65" y2="662.14" stroke="#64696E" stroke-width="3"/>
-<line x1="674.99" y1="638.14" x2="674.99" y2="662.14" stroke="#64696E" stroke-width="3"/>
-<circle cx="572.32" cy="650.14" r="11" fill="#181A1C"/>
-<text x="1156" y="662.25" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">+12</text>
-<text x="174" y="828.96" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">致敏信息</text>
-<line x1="396.78" y1="818.23" x2="582.26" y2="818.23" stroke="#64696E" stroke-width="5"/>
-<line x1="396.78" y1="806.23" x2="396.78" y2="830.23" stroke="#64696E" stroke-width="3"/>
-<line x1="582.26" y1="806.23" x2="582.26" y2="830.23" stroke="#64696E" stroke-width="3"/>
-<circle cx="489.52" cy="818.23" r="11" fill="#181A1C"/>
-<text x="1156" y="830.34" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">+7</text>
-<text x="174" y="997.05" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">贮存方法</text>
-<line x1="338.82" y1="986.32" x2="507.74" y2="986.32" stroke="#64696E" stroke-width="5"/>
-<line x1="338.82" y1="974.32" x2="338.82" y2="998.32" stroke="#64696E" stroke-width="3"/>
-<line x1="507.74" y1="974.32" x2="507.74" y2="998.32" stroke="#64696E" stroke-width="3"/>
-<circle cx="423.28" cy="986.32" r="11" fill="#181A1C"/>
-<text x="1156" y="998.43" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">+3</text>
-<text x="174" y="1165.14" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">保质期</text>
-<line x1="289.14" y1="1154.42" x2="424.94" y2="1154.42" stroke="#64696E" stroke-width="5"/>
-<line x1="289.14" y1="1142.42" x2="289.14" y2="1166.42" stroke="#64696E" stroke-width="3"/>
-<line x1="424.94" y1="1142.42" x2="424.94" y2="1166.42" stroke="#64696E" stroke-width="3"/>
-<circle cx="357.04" cy="1154.42" r="11" fill="#181A1C"/>
-<text x="1156" y="1166.53" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">−1</text>
-<text x="174" y="1333.24" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">净含量</text>
-<line x1="246.09" y1="1322.51" x2="368.63" y2="1322.51" stroke="#64696E" stroke-width="5"/>
-<line x1="246.09" y1="1310.51" x2="246.09" y2="1334.51" stroke="#64696E" stroke-width="3"/>
-<line x1="368.63" y1="1310.51" x2="368.63" y2="1334.51" stroke="#64696E" stroke-width="3"/>
-<circle cx="307.36" cy="1322.51" r="11" fill="#181A1C"/>
-<text x="1156" y="1334.62" font-size="35" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">−4</text>
-<line x1="44" y1="1482.56" x2="1156" y2="1482.56" stroke="#181A1C" stroke-width="2"/>
-<text x="44" y="1526.56" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　两组各 400 人。线段为独立样本比例差的 95% 置信区间，采用正态近似。</text>
-<text x="44" y="1564.78" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+<rect width="1200" height="1272" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">两版标签的正确率相差多少？</text>
+<line x1="44" y1="221.68" x2="1156" y2="221.68" stroke="#DFE2E5" stroke-width="2.5"/>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">数字版减纸质版（百分点）</text>
+<text x="1156" y="197.71" font-size="29" font-weight="600" text-anchor="end" fill="#323538">差值</text>
+<line x1="204" y1="303.31" x2="1036" y2="303.31" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="422.58" x2="1036" y2="422.58" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="541.85" x2="1036" y2="541.85" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="661.12" x2="1036" y2="661.12" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="780.39" x2="1036" y2="780.39" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="899.66" x2="1036" y2="899.66" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204" y1="1018.93" x2="1036" y2="1018.93" stroke="#DFE2E5" stroke-width="1.8"/>
+<line x1="204.0" y1="243.68" x2="204.0" y2="1078.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="204.0" y="1127.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">−10</text>
+<line x1="370.4" y1="243.68" x2="370.4" y2="1078.56" stroke="#656A70" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="370.4" y="1127.59" font-size="29" font-weight="700" text-anchor="middle" fill="#323538">0</text>
+<line x1="536.8" y1="243.68" x2="536.8" y2="1078.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="536.8" y="1127.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">10</text>
+<line x1="703.2" y1="243.68" x2="703.2" y2="1078.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="703.2" y="1127.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">20</text>
+<line x1="869.6" y1="243.68" x2="869.6" y2="1078.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="869.6" y="1127.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">30</text>
+<line x1="1036.0" y1="243.68" x2="1036.0" y2="1078.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1036.0" y="1127.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">40</text>
+<text x="170" y="313.0" font-size="28" font-weight="600" text-anchor="end" fill="#004EA2">召回批次</text>
+<line x1="666.59" y1="303.31" x2="872.93" y2="303.31" stroke="#004EA2" stroke-width="5"/>
+<line x1="666.59" y1="291.31" x2="666.59" y2="315.31" stroke="#004EA2" stroke-width="3"/>
+<line x1="872.93" y1="291.31" x2="872.93" y2="315.31" stroke="#004EA2" stroke-width="3"/>
+<circle cx="769.76" cy="303.31" r="13" fill="#004EA2"/>
+<text x="1156" y="314.04" font-size="31" font-weight="700" text-anchor="end" fill="#004EA2">+24</text>
+<text x="170" y="432.27" font-size="28" font-weight="400" text-anchor="end" fill="#323538">受托厂商</text>
+<line x1="531.81" y1="422.58" x2="741.47" y2="422.58" stroke="#64696E" stroke-width="5"/>
+<line x1="531.81" y1="410.58" x2="531.81" y2="434.58" stroke="#64696E" stroke-width="3"/>
+<line x1="741.47" y1="410.58" x2="741.47" y2="434.58" stroke="#64696E" stroke-width="3"/>
+<circle cx="636.64" cy="422.58" r="9" fill="#323538"/>
+<text x="1156" y="433.31" font-size="31" font-weight="500" text-anchor="end" fill="#323538">+16</text>
+<text x="170" y="551.54" font-size="28" font-weight="400" text-anchor="end" fill="#323538">委托方</text>
+<line x1="466.91" y1="541.85" x2="673.25" y2="541.85" stroke="#64696E" stroke-width="5"/>
+<line x1="466.91" y1="529.85" x2="466.91" y2="553.85" stroke="#64696E" stroke-width="3"/>
+<line x1="673.25" y1="529.85" x2="673.25" y2="553.85" stroke="#64696E" stroke-width="3"/>
+<circle cx="570.08" cy="541.85" r="9" fill="#323538"/>
+<text x="1156" y="552.58" font-size="31" font-weight="500" text-anchor="end" fill="#323538">+12</text>
+<text x="170" y="670.81" font-size="28" font-weight="400" text-anchor="end" fill="#323538">致敏信息</text>
+<line x1="393.7" y1="661.12" x2="580.06" y2="661.12" stroke="#64696E" stroke-width="5"/>
+<line x1="393.7" y1="649.12" x2="393.7" y2="673.12" stroke="#64696E" stroke-width="3"/>
+<line x1="580.06" y1="649.12" x2="580.06" y2="673.12" stroke="#64696E" stroke-width="3"/>
+<circle cx="486.88" cy="661.12" r="9" fill="#323538"/>
+<text x="1156" y="671.85" font-size="31" font-weight="500" text-anchor="end" fill="#323538">+7</text>
+<text x="170" y="790.08" font-size="28" font-weight="400" text-anchor="end" fill="#323538">贮存方法</text>
+<line x1="335.46" y1="780.39" x2="505.18" y2="780.39" stroke="#64696E" stroke-width="5"/>
+<line x1="335.46" y1="768.39" x2="335.46" y2="792.39" stroke="#64696E" stroke-width="3"/>
+<line x1="505.18" y1="768.39" x2="505.18" y2="792.39" stroke="#64696E" stroke-width="3"/>
+<circle cx="420.32" cy="780.39" r="9" fill="#323538"/>
+<text x="1156" y="791.11" font-size="31" font-weight="500" text-anchor="end" fill="#323538">+3</text>
+<text x="170" y="909.35" font-size="28" font-weight="400" text-anchor="end" fill="#323538">保质期</text>
+<line x1="285.54" y1="899.66" x2="421.98" y2="899.66" stroke="#64696E" stroke-width="5"/>
+<line x1="285.54" y1="887.66" x2="285.54" y2="911.66" stroke="#64696E" stroke-width="3"/>
+<line x1="421.98" y1="887.66" x2="421.98" y2="911.66" stroke="#64696E" stroke-width="3"/>
+<circle cx="353.76" cy="899.66" r="9" fill="#323538"/>
+<text x="1156" y="910.38" font-size="31" font-weight="500" text-anchor="end" fill="#323538">−1</text>
+<text x="170" y="1028.61" font-size="28" font-weight="400" text-anchor="end" fill="#323538">净含量</text>
+<line x1="242.27" y1="1018.93" x2="365.41" y2="1018.93" stroke="#64696E" stroke-width="5"/>
+<line x1="242.27" y1="1006.93" x2="242.27" y2="1030.93" stroke="#64696E" stroke-width="3"/>
+<line x1="365.41" y1="1006.93" x2="365.41" y2="1030.93" stroke="#64696E" stroke-width="3"/>
+<circle cx="303.84" cy="1018.93" r="9" fill="#323538"/>
+<text x="1156" y="1029.65" font-size="31" font-weight="500" text-anchor="end" fill="#323538">−4</text>
+<line x1="44" y1="1154.56" x2="1156" y2="1154.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1198.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　两组各 400 人。线段为独立样本比例差的 95% 置信区间，采用正态近似。</text>
+<text x="44" y="1236.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　模拟数据，仅供排版演示</text>
 </svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1394" viewBox="0 0 1200 1394" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>哪间自习室又大又安静？</title>
+<desc>湖畔有 180 席，声级为 36 分贝，从宿舍步行需 12 分钟。与它容量接近的北馆声级更高。</desc>
+<rect width="1200" height="1394" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">哪间自习室又大又安静？</text>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">背景声级（分贝）</text>
+<text x="1156" y="197.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">气泡面积和数字表示座位数</text>
+<line x1="44" y1="221.68" x2="1156" y2="221.68" stroke="#DFE2E5" stroke-width="2.5"/>
+<line x1="110.0" y1="264.68" x2="110.0" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="110.0" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">0</text>
+<line x1="314.4" y1="264.68" x2="314.4" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="314.4" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">4</text>
+<line x1="518.8" y1="264.68" x2="518.8" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="518.8" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">8</text>
+<line x1="723.2" y1="264.68" x2="723.2" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="723.2" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">12</text>
+<line x1="927.6" y1="264.68" x2="927.6" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="927.6" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">16</text>
+<line x1="1132.0" y1="264.68" x2="1132.0" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1132.0" y="1199.59" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">20</text>
+<line x1="110" y1="1150.56" x2="1132" y2="1150.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="1160.59" font-size="29" font-weight="400" text-anchor="end" fill="#323538">30</text>
+<line x1="110" y1="1002.91" x2="1132" y2="1002.91" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="1012.95" font-size="29" font-weight="400" text-anchor="end" fill="#323538">35</text>
+<line x1="110" y1="855.27" x2="1132" y2="855.27" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="865.3" font-size="29" font-weight="400" text-anchor="end" fill="#323538">40</text>
+<line x1="110" y1="707.62" x2="1132" y2="707.62" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="717.65" font-size="29" font-weight="400" text-anchor="end" fill="#323538">45</text>
+<line x1="110" y1="559.97" x2="1132" y2="559.97" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="570.01" font-size="29" font-weight="400" text-anchor="end" fill="#323538">50</text>
+<line x1="110" y1="412.33" x2="1132" y2="412.33" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="422.36" font-size="29" font-weight="400" text-anchor="end" fill="#323538">55</text>
+<line x1="110" y1="264.68" x2="1132" y2="264.68" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="87" y="274.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">60</text>
+<text x="621.0" y="1242.59" font-size="29" font-weight="600" text-anchor="middle" fill="#323538">从宿舍步行用时（分钟）</text>
+<circle cx="723.2" cy="973.38" r="85.0" fill="#004EA2" fill-opacity="0.25" stroke="#004EA2" stroke-width="2.2"/>
+<circle cx="927.6" cy="648.56" r="78.88" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="365.5" cy="530.44" r="67.94" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="774.3" cy="441.86" r="62.4" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="518.8" cy="737.15" r="58.75" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="978.7" cy="884.8" r="50.29" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="314.4" cy="914.33" r="46.99" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<circle cx="569.9" cy="559.97" r="43.89" fill="#64696E" fill-opacity="0.14" stroke="#64696E" stroke-width="2.2"/>
+<text x="723.2" y="966.73" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">湖畔</text>
+<text x="723.2" y="998.03" font-size="25" font-weight="400" text-anchor="middle" fill="#004EA2">180</text>
+<text x="927.6" y="641.9" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">北馆</text>
+<text x="927.6" y="673.21" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">155</text>
+<text x="365.5" y="523.79" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">南楼</text>
+<text x="365.5" y="555.09" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">115</text>
+<text x="774.3" y="435.2" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">西馆</text>
+<text x="774.3" y="466.51" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">97</text>
+<text x="518.8" y="730.49" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">东馆</text>
+<text x="518.8" y="761.8" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">86</text>
+<text x="978.7" y="878.14" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">学苑</text>
+<text x="978.7" y="909.45" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">63</text>
+<text x="314.4" y="907.67" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">松园</text>
+<text x="314.4" y="938.98" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">55</text>
+<text x="569.9" y="553.32" font-size="27" font-weight="500" text-anchor="middle" fill="#323538">艺苑</text>
+<text x="569.9" y="584.62" font-size="25" font-weight="400" text-anchor="middle" fill="#656A70">48</text>
+<line x1="44" y1="1276.56" x2="1156" y2="1276.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1320.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每个气泡代表一间自习室。横轴为步行用时，位置越低越安静。</text>
+<text x="44" y="1358.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　校园自习室观察（模拟数据）</text>
+</svg>

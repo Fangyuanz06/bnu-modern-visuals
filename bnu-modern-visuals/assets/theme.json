@@ -1,20 +1,30 @@
 {
   "page": {"width": 1200, "posterHeight": 1600, "margin": 44, "footMargin": 38, "gutter": 48},
   "fonts": {
-    "title": "'Noto Serif CJK SC','Source Han Serif SC','Noto Serif SC','Songti SC','STSong','SimSun',serif",
-    "body": "'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif"
+    "title": "'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif",
+    "body": "'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif"
   },
-  "size": {"caption": 38, "headline": 70, "subtitle": 42, "facet": 34, "label": 31, "axis": 29, "note": 26},
+  "size": {"caption": 56, "headline": 84, "subtitle": 48, "facet": 33, "label": 28, "axis": 29, "note": 26},
   "stroke": {"grid": 1.8, "baseline": 2.5, "quiet": 3, "focus": 5, "endRadius": 10},
   "color": {
-    "paper": "#F4F4F4", "ink": "#3C3C3C", "muted": "#656A70", "grid": "#DFE3E6",
+    "paper": "#F4F4F4", "ink": "#3C3C3C", "title": "#393939", "muted": "#656A70", "footnote": "#777B7F", "grid": "#DFE3E6",
     "context": "#C2C7CC", "reference": "#7D8791", "node": "#EBEBEB", "white": "#FFFFFF",
     "focus": "#004EA2", "tint": "#D9E7F6", "wash": "#EAF0F8",
+    "phase": "#E2EFE7", "phaseInk": "#4B775A",
+    "field": "#ECF1EE", "boundary": "#A7C5B7", "negative": "#BC4335", "blush": "#F1D9D5",
     "teal": "#006E69", "ochre": "#925917", "purple": "#715081"
   },
   "modern": {
-    "ink": "#181A1C", "paper": "#F4F4F4", "grid": "#DADDE0", "context": "#BBC1C8",
-    "reference": "#64696E", "node": "#E4E6E8", "rule": 4, "focusLine": 7
+    "ink": "#323538", "paper": "#F4F4F4", "grid": "#DFE2E5", "context": "#C7CDD2",
+    "reference": "#64696E", "node": "#E8EAEC", "rule": 2.5, "focusLine": 5
+  },
+  "phaseLabel": {"size": 24, "minSize": 18, "inset": 5},
+  "rank": {
+    "base": {"fill": "#ECECEC", "stroke": "#D2D0CE", "link": "#DCDCDC"},
+    "compare": {"fill": "#EFDCDA", "stroke": "#D99B94", "link": "#E8D3D1"},
+    "focus": {"fill": "#D8E6F5", "stroke": "focus", "link": "focus"},
+    "width": 156, "height": 61, "radius": 7, "stroke": 2.3, "focusStroke": 3.4,
+    "link": 2.8, "focusLine": 3.8, "minGapShare": 0.225, "pitch": 130
   },
   "sequential": ["#E4EDF7", "#B6D2EE", "#7EAFDF", "#286BAF", "#004EA2"],
   "likert": ["#962720", "#F2C4BE", "#E8E8E8", "#B6D2EE", "#004EA2"],

@@ -4,17 +4,21 @@
 
 ```sh
 python3 scripts/render.py --examples /tmp/bnu-charts
+python3 scripts/render.py --example books --mode poster /tmp/books.svg
+python3 scripts/render.py --example facets --mode poster /tmp/facets.svg
 python3 scripts/render.py /tmp/one.json /tmp/one.svg
 python3 scripts/render.py /tmp/one.json /tmp/with-caption.svg --mode caption
 python3 scripts/render.py /tmp/one.json /tmp/poster.svg --mode poster
 python3 scripts/render.py --style editorial --mode poster --examples /tmp/bnu-editorial
 ```
 
-默认 `figure` 只画图形、读数、图例和来源。SVG 的 `<title>` 与 `<desc>` 保留可访问说明。`--mode caption` 加短图题。`--mode poster` 在 1200 × 1600 画幅中重排数据、绘制大标题与可选 `subtitle`。其余画幅宽 1200，高度由图型与内容决定。`--style modern` 默认采用几何构成与黑体，`--style editorial` 采用较轻的线面与宋体图题。两版均用中性浅灰，标题与风格独立选择。字体回退顺序见 [主题](../assets/theme.json)，使用电脑已有字体，换设备后应复查字宽与中文显示。指定输出路径会写入同名文件。
+默认 `figure` 只画图形、读数、图例和来源。SVG 的 `<title>` 与 `<desc>` 保留可访问说明。`--mode caption` 加短图题。`--mode poster` 使用居中大宋体和可选副题，画布宽 1200，最高 1600，按内容密度收短。需要固定 3∶4 时在输入加 `"fixedPoster": true`。两版都保留中性浅灰纸面、宋体图题和黑体正文。`modern` 用几何符号和读数列帮助比较，`editorial` 减轻分组线和字重。输出路径与现有文件同名时会覆盖。
+
+一次只看一例可用 `--example`。样张代号默认为图型名。`books` 与 `rank` 使用同一绘图函数，分别展示五列十行和四列七行。可从手册导出单例数据，或从 [整套输入](../assets/examples.json) 里取出单个对象。
 
 ## 最小输入
 
-把下面的一个对象存成 `one.json`。[十三组演示输入](../assets/examples.json) 在一个数组中，各取一项即可。改真实数据时同步替换标题、说明、口径与来源。
+把下面的一个对象存成 `one.json`。[28 组演示输入](../assets/examples.json) 在一个数组中，各取一项即可。改真实数据时同步替换标题、说明、口径与来源。
 
 ```json
 {
@@ -33,11 +37,28 @@ python3 scripts/render.py --style editorial --mode poster --examples /tmp/bnu-ed
 
 每图提供 `type`、`title`、`unit`、`source`，建议提供 `note` 和 `desc`。后者用于无障碍描述。数值用 JSON 数字，百分比示例中的 57 表示 57%。`ticks` 递增，首末值覆盖所有数据。行名唯一，先按题意排序，渲染时保留输入顺序。文本过长或位置很挤时应调整文案或另排。
 
+- 标题 `title` 可用 JSON 转义序列 `\n` 指定换行。海报中的 `subtitle` 补充结论或范围。SVG 文本优先用思源系列，完整中英文字体候选见 [主题](../assets/theme.json)。本机字体族名不同可加 `"fonts": {"title": "思源宋体 CN", "body": "思源黑体 CN"}`，程序优先用这两个名称，再按内置列表回退。字体文件由查看设备提供。
+- `bandLabel` 给阶段命名。分面图用 `"band": [10,12], "bandLabel": "晚自习"` 标注第 11 到第 13 个时点之间的区间。只在首幅标字，其他面板保留相同色带。不提供名称时只铺底色，不加文字。事件名或刻度已说明范围时省略名称。带内文字独立使用常规字重、无描边。按宽度适配到 18–24，过窄时尝试竖排短中文，线密或仍放不下时退到单位旁的图例。
+
+
 | type | 数据结构 | 适用边界 |
 |---|---|---|
-| `facets` | `labels` 为等间隔时点，各行 `[对象, 值1, 值2, …]`，共享 `ticks`，可用 `band: [起点下标, 终点下标]` | 每个分面轮流突出一个对象，空值填 `null` 断线。异步序列先对齐实际时点 |
-| `rank` | `labels` 为各期名，行如 `["价格",1,2,null,3]`，`focus` 为要跟踪的行名 | 每期名次不重叠，空值处断线，并列名次需另排 |
-| `events` | 等间隔 `labels`、`values`、`ticks` 与按下标递增的 `events`，如 `[[3,"改版"]]` | 事件位于时间轴内部，文字分排于曲线上方。下标从 0 开始，`null` 断线 |
+| `court` | 行为 `[项目, 场地, [[x, y, 角色, 方向], …]]`。场地代号 `futsal`、`basket`、`volley`、`doubles` | 左上角为 (0,0)，右下角为 (1,1)。方向取 left、right、above、below。按点计人数。站位和比例为示意 |
+| `seats` | 行为 `[时点, ["1001","0100", …]]`，1 有人、0 空座 | 偶数行、偶数列，所有时点同一布局。每两排共桌，过道居中 |
+| `clock` | `start` 为首段起点小时数，行按时间顺序给 `[活动, 时长]`，可指定 `focus` | 0 ≤ 起点 < 24，合计 24 小时。当前直标版每段至少 1.5 小时，短段改用轨道图 |
+| `flow` | `labels` 为两期名。各行 `[原类别, 去向1人数, 去向2人数, …]`，去向顺序与行名顺序相同 | 同一批人，2–6 个类别。两期均须有足够人数容纳直标。带色按第一期分组 |
+| `bar` | 行为 `[项目, 值]`，`ticks`、可选 `focus` | 非负，刻度从零开始。保留输入行序 |
+| `grouped` | `labels` 为 2–3 个组名，行给出项目名及各组值，`ticks` 为纵轴 | 共用零基线。缺失需先明确处理，不能自动补零 |
+| `stacked` | `labels` 为 2–5 个类别，行给出名称及各类别人数或权重 | 按组内总数计算百分比。每行合计大于零，极窄段不标内部数字 |
+| `waterfall` | 行为 `[项目, 变动额]`，首行填期初余额，`totalLabel` 为末列名，另给 `ticks` | 末列由脚本求和。示例要求所有中间余额非负，纵轴从零起并覆盖累计最大值 |
+| `line`、`area` | `labels` 为等距时点，行给出名称和各时点值，纵轴 `ticks` | 折线最多四组，`focus` 为重点行。浅色面积只画单组非负量，纵轴从零开始。遇 `null` 断开 |
+| `histogram` | 原始 `values`，等宽组界 `edges`，人数轴 `ticks` 与横轴名 `xlabel` | 左闭右开，最后一箱含右端。组界要覆盖全部观测，蓝框标众数组 |
+| `scatter` | `values` 为成对观测 `[[x,y], …]`，`xticks`、`ticks`、`xlabel` | `fit: true` 显示带截距的最小二乘直线，仅在实际横轴观测范围内绘制 |
+| `bubble` | 行为 `[名称, x, y, 规模]`，`xticks`、`ticks`、`xlabel`、`sizeLabel`，可选 `focus` | 规模须为正，半径按平方根变换。扩展刻度以容纳整个气泡，点密时移文字 |
+| `donut` | 行为 `[类别, 数量]`，`totalLabel` 给总量名称，可选 `focus` | 2–6 个互斥正数类别，按总量计算扇区角度与百分比 |
+| `facets` | `labels` 为等间隔时点，各行 `[对象, 值1, 值2, …]`，共享 `ticks`，可用 `band: [起点下标, 终点下标]` 和 `bandLabel` | 每个分面轮流突出一个对象，空值填 `null` 断线。异步序列先对齐实际时点 |
+| `rank` | `labels` 为各期名，行如 `["价格",1,2,null,3]`，`focus` 为主行名，`compare` 为另一参照行名 | 每期名次不重叠，空值处断线，并列名次需另排 |
+| `events` | 等间隔 `labels`、`values`、`ticks` 与按下标递增的 `events`，如 `[[3,"改版"]]` | 可用 `bandLabel` 标出第一段色带。事件位于时间轴内部，文字分排于曲线上方。下标从 0 开始，`null` 断线 |
 | `swarm` | `values` 是原始观测，`ticks` 为横轴，`bands` 为数值区间数组，`marks` 为 `[原数组下标, 名称]` 数组 | 下标从 0 开始。可选 `log: true` 只用于正数并标明对数。纵向避让不移动横坐标，密集大样本宜改分箱 |
 | `pair` | 两个 `labels`，每行 `[项目, 第一组, 第二组]`，共享 `ticks` | 数值相等时用同心标记，第一组数值在下，第二组在上 |
 | `interval` | 每行 `[项目, 估计值, 下限, 上限]`。可给 `focus`、`column`。无差异值 `baseline` 默认 0，须在 `ticks` 中 | 线性轴。传入已按设计计算、包含估计值的区间。在图注注明方法和置信水平。比值需要对数轴时另画 |

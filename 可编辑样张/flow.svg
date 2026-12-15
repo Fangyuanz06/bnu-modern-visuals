@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1087" viewBox="0 0 1200 1087" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>搬进新校区后
+骑车上课的人多了</title>
+<desc>从左向右读，骑车人数从 44 人增至 83 人。原本走路的 90 人中，有 32 人转为骑车。</desc>
+<rect width="1200" height="1087" fill="#F4F4F4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">主要通勤方式（人）</text>
+<text x="258" y="110.03" font-size="29" font-weight="600" text-anchor="middle" fill="#323538">搬迁前</text>
+<rect x="254" y="142" width="16" height="295.58" fill="#7297B8"/>
+<text x="236" y="299.82" font-size="29" font-weight="400" text-anchor="end" fill="#323538">步行  90</text>
+<rect x="254" y="489.58" width="16" height="144.51" fill="#004EA2"/>
+<text x="236" y="571.87" font-size="29" font-weight="400" text-anchor="end" fill="#323538">骑车  44</text>
+<rect x="254" y="686.08" width="16" height="118.23" fill="#C8887B"/>
+<text x="236" y="755.23" font-size="29" font-weight="400" text-anchor="end" fill="#323538">校车  36</text>
+<rect x="254" y="856.32" width="16" height="65.68" fill="#8F91B1"/>
+<text x="236" y="899.19" font-size="29" font-weight="400" text-anchor="end" fill="#323538">其他  20</text>
+<text x="942" y="110.03" font-size="29" font-weight="600" text-anchor="middle" fill="#323538">搬迁后</text>
+<rect x="930" y="142" width="16" height="183.92" fill="#7297B8"/>
+<text x="964" y="243.99" font-size="29" font-weight="400" text-anchor="start" fill="#323538">步行  56</text>
+<rect x="930" y="377.92" width="16" height="272.59" fill="#004EA2"/>
+<text x="964" y="524.24" font-size="29" font-weight="400" text-anchor="start" fill="#323538">骑车  83</text>
+<rect x="930" y="702.51" width="16" height="111.66" fill="#C8887B"/>
+<text x="964" y="768.37" font-size="29" font-weight="400" text-anchor="start" fill="#323538">校车  34</text>
+<rect x="930" y="866.17" width="16" height="55.83" fill="#8F91B1"/>
+<text x="964" y="904.12" font-size="29" font-weight="400" text-anchor="start" fill="#323538">其他  17</text>
+<path d="M270 142 C585 142 615 142 930 142 v151.07368421052632 C615 293.0736842105263 585 293.0736842105263 270 293.0736842105263 Z" fill="#7297B8" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 293.0736842105263 C585 293.0736842105263 615 377.9157894736842 930 377.9157894736842 v105.09473684210526 C615 483.01052631578943 585 398.1684210526316 270 398.1684210526316 Z" fill="#7297B8" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 398.1684210526316 C585 398.1684210526316 615 702.5052631578947 930 702.5052631578947 v32.8421052631579 C615 735.3473684210526 585 431.0105263157895 270 431.0105263157895 Z" fill="#7297B8" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 431.0105263157895 C585 431.0105263157895 615 866.1684210526315 930 866.1684210526315 v6.568421052631579 C615 872.7368421052631 585 437.5789473684211 270 437.5789473684211 Z" fill="#7297B8" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 686.0842105263158 C585 686.0842105263158 615 309.4947368421053 930 309.4947368421053 v9.852631578947369 C615 319.34736842105264 585 695.9368421052632 270 695.9368421052632 Z" fill="#C8887B" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 695.9368421052632 C585 695.9368421052632 615 597.957894736842 930 597.957894736842 v42.694736842105264 C615 640.6526315789473 585 738.6315789473684 270 738.6315789473684 Z" fill="#C8887B" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 738.6315789473684 C585 738.6315789473684 615 748.4842105263158 930 748.4842105263158 v62.4 C615 810.8842105263158 585 801.0315789473684 270 801.0315789473684 Z" fill="#C8887B" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 801.0315789473684 C585 801.0315789473684 615 872.7368421052631 930 872.7368421052631 v3.2842105263157895 C615 876.0210526315789 585 804.3157894736842 270 804.3157894736842 Z" fill="#C8887B" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 856.3157894736842 C585 856.3157894736842 615 319.34736842105264 930 319.34736842105264 v6.568421052631579 C615 325.91578947368424 585 862.8842105263158 270 862.8842105263158 Z" fill="#8F91B1" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 862.8842105263158 C585 862.8842105263158 615 640.6526315789473 930 640.6526315789473 v9.852631578947369 C615 650.5052631578947 585 872.7368421052631 270 872.7368421052631 Z" fill="#8F91B1" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 872.7368421052631 C585 872.7368421052631 615 810.8842105263158 930 810.8842105263158 v3.2842105263157895 C615 814.1684210526315 585 876.0210526315789 270 876.0210526315789 Z" fill="#8F91B1" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 876.0210526315789 C585 876.0210526315789 615 876.0210526315789 930 876.0210526315789 v45.97894736842105 C615 921.9999999999999 585 921.9999999999999 270 921.9999999999999 Z" fill="#8F91B1" fill-opacity="0.34" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 489.57894736842104 C585 489.57894736842104 615 293.0736842105263 930 293.0736842105263 v16.42105263157895 C615 309.4947368421053 585 506.0 270 506.0 Z" fill="#004EA2" fill-opacity="0.55" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 506.0 C585 506.0 615 483.01052631578943 930 483.01052631578943 v114.94736842105263 C615 597.957894736842 585 620.9473684210526 270 620.9473684210526 Z" fill="#004EA2" fill-opacity="0.55" stroke="#F4F4F4" stroke-width="0.9"/>
+<path d="M270 620.9473684210526 C585 620.9473684210526 615 735.3473684210526 930 735.3473684210526 v13.136842105263158 C615 748.4842105263158 585 634.0842105263158 270 634.0842105263158 Z" fill="#004EA2" fill-opacity="0.55" stroke="#F4F4F4" stroke-width="0.9"/>
+<line x1="44" y1="969" x2="1156" y2="969" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1013.0" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　两次均为同一批 200 人。带宽代表人数，颜色按搬迁前的出行方式区分。</text>
+<text x="44" y="1051.22" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　学生通勤追踪（模拟数据）</text>
+</svg>

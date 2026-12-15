@@ -1,98 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="962" viewBox="0 0 1200 962" role="img" lang="zh-CN">
-<title>买零食时最先看哪一项？</title>
-<desc>四轮调查中，配料表从第五位升到第二位。</desc>
-<rect width="1200" height="962" fill="#F4F4F4"/>
-<line x1="44" y1="77" x2="1156" y2="77" stroke="#181A1C" stroke-width="4"/>
-<text x="74" y="52.03" font-size="29" font-weight="600" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">名次</text>
-<text x="249.5" y="53.76" font-size="34" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第一轮</text>
-<text x="508.5" y="53.76" font-size="34" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第二轮</text>
-<text x="767.5" y="53.76" font-size="34" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第三轮</text>
-<text x="1026.5" y="53.76" font-size="34" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">第四轮</text>
-<text x="74" y="145.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">1</text>
-<text x="74" y="254.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">2</text>
-<text x="74" y="363.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">3</text>
-<text x="74" y="472.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">4</text>
-<text x="74" y="581.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">5</text>
-<text x="74" y="690.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">6</text>
-<text x="74" y="799.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">7</text>
-<line x1="346.5" y1="135" x2="411.5" y2="135" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="135" x2="670.5" y2="135" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="135" x2="929.5" y2="135" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="244" x2="411.5" y2="244" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="244" x2="670.5" y2="353" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="353" x2="929.5" y2="353" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="353" x2="411.5" y2="462" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="462" x2="670.5" y2="571" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="571" x2="929.5" y2="462" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="462" x2="411.5" y2="353" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="353" x2="670.5" y2="462" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="462" x2="929.5" y2="571" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="680" x2="411.5" y2="789" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="789" x2="670.5" y2="789" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="789" x2="929.5" y2="680" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="789" x2="411.5" y2="680" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="605.5" y1="680" x2="670.5" y2="680" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="864.5" y1="680" x2="929.5" y2="789" stroke="#BBC1C8" stroke-width="3"/>
-<line x1="346.5" y1="571" x2="411.5" y2="571" stroke="#004EA2" stroke-width="7"/>
-<line x1="605.5" y1="571" x2="670.5" y2="244" stroke="#004EA2" stroke-width="7"/>
-<line x1="864.5" y1="244" x2="929.5" y2="244" stroke="#004EA2" stroke-width="7"/>
-<rect x="152.5" y="103.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="145.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">价格</text>
-<rect x="411.5" y="103.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="145.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">价格</text>
-<rect x="670.5" y="103.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="145.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">价格</text>
-<rect x="929.5" y="103.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="145.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">价格</text>
-<rect x="152.5" y="212.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="254.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">口味</text>
-<rect x="411.5" y="212.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="254.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">口味</text>
-<rect x="670.5" y="321.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="363.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">口味</text>
-<rect x="929.5" y="321.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="363.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">口味</text>
-<rect x="152.5" y="321.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="363.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">品牌</text>
-<rect x="411.5" y="430.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="472.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">品牌</text>
-<rect x="670.5" y="539.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="581.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">品牌</text>
-<rect x="929.5" y="430.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="472.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">品牌</text>
-<rect x="152.5" y="430.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="472.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">保质期</text>
-<rect x="411.5" y="321.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="363.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">保质期</text>
-<rect x="670.5" y="430.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="472.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">保质期</text>
-<rect x="929.5" y="539.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="581.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">保质期</text>
-<rect x="152.5" y="539.0" width="194" height="64" fill="#004EA2"/>
-<text x="249.5" y="581.73" font-size="31" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">配料表</text>
-<rect x="411.5" y="539.0" width="194" height="64" fill="#004EA2"/>
-<text x="508.5" y="581.73" font-size="31" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">配料表</text>
-<rect x="670.5" y="212.0" width="194" height="64" fill="#004EA2"/>
-<text x="767.5" y="254.73" font-size="31" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">配料表</text>
-<rect x="929.5" y="212.0" width="194" height="64" fill="#004EA2"/>
-<text x="1026.5" y="254.73" font-size="31" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">配料表</text>
-<rect x="152.5" y="648.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="690.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">净含量</text>
-<rect x="411.5" y="757.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="799.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">净含量</text>
-<rect x="670.5" y="757.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="799.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">净含量</text>
-<rect x="929.5" y="648.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="690.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">净含量</text>
-<rect x="152.5" y="757.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="249.5" y="799.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">包装</text>
-<rect x="411.5" y="648.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="508.5" y="690.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">包装</text>
-<rect x="670.5" y="648.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="767.5" y="690.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">包装</text>
-<rect x="929.5" y="757.0" width="194" height="64" fill="#E4E6E8"/>
-<text x="1026.5" y="799.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">包装</text>
-<line x1="44" y1="844.0" x2="1156" y2="844.0" stroke="#181A1C" stroke-width="2"/>
-<text x="44" y="888.0" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　按每轮首选人数从多到少排列，每轮 400 人，单选。</text>
-<text x="44" y="926.22" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="976" viewBox="0 0 1200 976" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>买零食先看什么？</title>
+<desc>买零食时最先看的项目按选择人数排名。价格连续四轮第一。配料表在第三轮从第五升至第二，超过口味，第四轮仍排第二。</desc>
+<rect width="1200" height="976" fill="#F4F4F4"/>
+<text x="79" y="52.38" font-size="30" font-weight="600" text-anchor="middle" fill="#323538">名次</text>
+<text x="230.0" y="52.73" font-size="31" font-weight="500" text-anchor="middle" fill="#323538">第一轮</text>
+<text x="501.33" y="52.73" font-size="31" font-weight="500" text-anchor="middle" fill="#323538">第二轮</text>
+<text x="772.67" y="52.73" font-size="31" font-weight="500" text-anchor="middle" fill="#323538">第三轮</text>
+<text x="1044.0" y="52.73" font-size="31" font-weight="500" text-anchor="middle" fill="#323538">第四轮</text>
+<text x="79" y="120.38" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">1</text>
+<text x="79" y="232.83" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">2</text>
+<text x="79" y="345.28" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">3</text>
+<text x="79" y="457.73" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">4</text>
+<text x="79" y="570.18" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">5</text>
+<text x="79" y="682.63" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">6</text>
+<text x="79" y="795.08" font-size="30" font-weight="400" text-anchor="middle" fill="#323538">7</text>
+<line x1="316.0" y1="110.0" x2="415.33" y2="110.0" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="587.33" y1="110.0" x2="686.67" y2="110.0" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="858.67" y1="110.0" x2="958.0" y2="110.0" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="316.0" y1="334.9" x2="415.33" y2="447.35" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="587.33" y1="447.35" x2="686.67" y2="559.8" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="858.67" y1="559.8" x2="958.0" y2="447.35" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="316.0" y1="447.35" x2="415.33" y2="334.9" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="587.33" y1="334.9" x2="686.67" y2="447.35" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="858.67" y1="447.35" x2="958.0" y2="559.8" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="316.0" y1="672.25" x2="415.33" y2="784.7" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="587.33" y1="784.7" x2="686.67" y2="784.7" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="858.67" y1="784.7" x2="958.0" y2="672.25" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="316.0" y1="784.7" x2="415.33" y2="672.25" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="587.33" y1="672.25" x2="686.67" y2="672.25" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="858.67" y1="672.25" x2="958.0" y2="784.7" stroke="#DCDCDC" stroke-width="2.8"/>
+<line x1="316.0" y1="222.45" x2="415.33" y2="222.45" stroke="#E8D3D1" stroke-width="2.8"/>
+<line x1="587.33" y1="222.45" x2="686.67" y2="334.9" stroke="#E8D3D1" stroke-width="2.8"/>
+<line x1="858.67" y1="334.9" x2="958.0" y2="334.9" stroke="#E8D3D1" stroke-width="2.8"/>
+<line x1="316.0" y1="559.8" x2="415.33" y2="559.8" stroke="#004EA2" stroke-width="3.8"/>
+<line x1="587.33" y1="559.8" x2="686.67" y2="222.45" stroke="#004EA2" stroke-width="3.8"/>
+<line x1="858.67" y1="222.45" x2="958.0" y2="222.45" stroke="#004EA2" stroke-width="3.8"/>
+<rect x="144.0" y="77.5" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="230.0" y="120.03" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">价格</text>
+<rect x="415.33" y="77.5" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="501.33" y="120.03" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">价格</text>
+<rect x="686.67" y="77.5" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="772.67" y="120.03" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">价格</text>
+<rect x="958.0" y="77.5" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="1044.0" y="120.03" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">价格</text>
+<rect x="144.0" y="189.95" width="172" height="65" fill="#EFDCDA" rx="7" stroke="#D99B94" stroke-width="2.3"/>
+<text x="230.0" y="232.48" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">口味</text>
+<rect x="415.33" y="189.95" width="172" height="65" fill="#EFDCDA" rx="7" stroke="#D99B94" stroke-width="2.3"/>
+<text x="501.33" y="232.48" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">口味</text>
+<rect x="686.67" y="302.4" width="172" height="65" fill="#EFDCDA" rx="7" stroke="#D99B94" stroke-width="2.3"/>
+<text x="772.67" y="344.93" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">口味</text>
+<rect x="958.0" y="302.4" width="172" height="65" fill="#EFDCDA" rx="7" stroke="#D99B94" stroke-width="2.3"/>
+<text x="1044.0" y="344.93" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">口味</text>
+<rect x="144.0" y="302.4" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="230.0" y="344.93" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">品牌</text>
+<rect x="415.33" y="414.85" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="501.33" y="457.38" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">品牌</text>
+<rect x="686.67" y="527.3" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="772.67" y="569.83" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">品牌</text>
+<rect x="958.0" y="414.85" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="1044.0" y="457.38" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">品牌</text>
+<rect x="144.0" y="414.85" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="230.0" y="457.38" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">保质期</text>
+<rect x="415.33" y="302.4" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="501.33" y="344.93" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">保质期</text>
+<rect x="686.67" y="414.85" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="772.67" y="457.38" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">保质期</text>
+<rect x="958.0" y="527.3" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="1044.0" y="569.83" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">保质期</text>
+<rect x="144.0" y="527.3" width="172" height="65" fill="#D8E6F5" rx="7" stroke="#004EA2" stroke-width="3.4"/>
+<text x="230.0" y="569.83" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">配料表</text>
+<rect x="415.33" y="527.3" width="172" height="65" fill="#D8E6F5" rx="7" stroke="#004EA2" stroke-width="3.4"/>
+<text x="501.33" y="569.83" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">配料表</text>
+<rect x="686.67" y="189.95" width="172" height="65" fill="#D8E6F5" rx="7" stroke="#004EA2" stroke-width="3.4"/>
+<text x="772.67" y="232.48" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">配料表</text>
+<rect x="958.0" y="189.95" width="172" height="65" fill="#D8E6F5" rx="7" stroke="#004EA2" stroke-width="3.4"/>
+<text x="1044.0" y="232.48" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">配料表</text>
+<rect x="144.0" y="639.75" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="230.0" y="682.28" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">净含量</text>
+<rect x="415.33" y="752.2" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="501.33" y="794.73" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">净含量</text>
+<rect x="686.67" y="752.2" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="772.67" y="794.73" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">净含量</text>
+<rect x="958.0" y="639.75" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="1044.0" y="682.28" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">净含量</text>
+<rect x="144.0" y="752.2" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="230.0" y="794.73" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">包装</text>
+<rect x="415.33" y="639.75" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="501.33" y="682.28" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">包装</text>
+<rect x="686.67" y="639.75" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="772.67" y="682.28" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">包装</text>
+<rect x="958.0" y="752.2" width="172" height="65" fill="#ECECEC" rx="7" stroke="#D2D0CE" stroke-width="2.3"/>
+<text x="1044.0" y="794.73" font-size="29" font-weight="400" text-anchor="middle" fill="#56595C">包装</text>
+<text x="44" y="902.2" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每轮 400 人单选，按各项获选人数从多到少排名。</text>
+<text x="44" y="940.42" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　零食选购调查（模拟数据）</text>
 </svg>

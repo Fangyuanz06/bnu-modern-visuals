@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>从双打到六人排球
+队友都站在哪儿？</title>
+<desc>从两人到六人，队员如何分布在场地上？羽毛球双打一前一后，排球场的六人则分成前后两排。</desc>
+<rect width="1200" height="1600" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">从双打到六人排球</text>
+<text x="600.0" y="216.66" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">队友都站在哪儿？</text>
+<text x="44" y="304.39" font-size="29" font-weight="600" text-anchor="start" fill="#323538">每个蓝点代表本方一名队员</text>
+<text x="64" y="452.72" font-size="36" font-weight="600" text-anchor="start" fill="#323538">羽毛球双打</text>
+<text x="64" y="509.68" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">2 人</text>
+<rect x="346.0" y="344.36" width="758" height="243.8" fill="#ECF1EE" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="395.27" y1="344.36" x2="395.27" y2="588.16" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="615.09" y1="344.36" x2="615.09" y2="588.16" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="834.91" y1="344.36" x2="834.91" y2="588.16" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="1054.73" y1="344.36" x2="1054.73" y2="588.16" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="346.0" y1="364.6" x2="1104.0" y2="364.6" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="346.0" y1="567.92" x2="1104.0" y2="567.92" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="346.0" y1="466.26" x2="615.09" y2="466.26" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="834.91" y1="466.26" x2="1104.0" y2="466.26" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="725.0" y1="335.83" x2="725.0" y2="596.69" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="449.85" cy="488.2" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="467.85" y="497.2" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">后场</text>
+<circle cx="641.62" cy="424.81" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="623.62" y="433.81" font-size="26" font-weight="400" text-anchor="end" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">网前</text>
+<line x1="44" y1="608.16" x2="1156" y2="608.16" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="64" y="736.52" font-size="36" font-weight="600" text-anchor="start" fill="#323538">三人篮球</text>
+<text x="64" y="793.48" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">3 人</text>
+<rect x="427.0" y="628.16" width="596" height="243.8" fill="#ECF1EE" stroke="#A7C5B7" stroke-width="2.3"/>
+<rect x="808.44" y="706.18" width="214.56" height="87.77" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="808.44" cy="750.06" r="32.91" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M1023.0 641.569 H725 A125.16 108.49099999999999 0 0 0 725 858.5509999999999 H1023.0" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="987.24" y1="723.24" x2="987.24" y2="776.88" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="977.24" cy="750.06" r="10" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="522.36" cy="757.37" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="522.36" y="796.37" font-size="26" font-weight="400" text-anchor="middle" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">持球</text>
+<circle cx="730.96" cy="681.8" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="748.96" y="690.79" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">侧翼</text>
+<circle cx="862.08" cy="801.26" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="862.08" y="840.25" font-size="26" font-weight="400" text-anchor="middle" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">篮下</text>
+<line x1="44" y1="891.96" x2="1156" y2="891.96" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="64" y="1020.32" font-size="36" font-weight="600" text-anchor="start" fill="#323538">五人制足球</text>
+<text x="64" y="1077.28" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">5 人</text>
+<rect x="325.0" y="911.96" width="800" height="243.8" fill="#ECF1EE" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="725.0" y1="911.96" x2="725.0" y2="1155.76" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="725" cy="1033.86" r="46.32" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="725" cy="1033.86" r="3.5" fill="#A7C5B7"/>
+<path d="M325.0 963.1579999999999 Q395.702 963.1579999999999 395.702 1033.86 T325.0 1104.562" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<rect x="314.0" y="1011.92" width="11" height="43.88" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M1125.0 963.1579999999999 Q1054.298 963.1579999999999 1054.298 1033.86 T1125.0 1104.562" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<rect x="1125.0" y="1011.92" width="11" height="43.88" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="373.8" cy="1033.86" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="391.8" y="1042.86" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">门将</text>
+<circle cx="549.0" cy="1031.42" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="549.0" y="1070.42" font-size="26" font-weight="400" text-anchor="middle" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">后卫</text>
+<circle cx="645.0" cy="960.72" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="663.0" y="969.72" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">左翼</text>
+<circle cx="645.0" cy="1107.0" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="663.0" y="1116.0" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">右翼</text>
+<circle cx="869.0" cy="1033.86" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="887.0" y="1042.86" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">前锋</text>
+<line x1="44" y1="1175.76" x2="1156" y2="1175.76" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="64" y="1304.12" font-size="36" font-weight="600" text-anchor="start" fill="#323538">六人排球</text>
+<text x="64" y="1361.08" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">6 人</text>
+<rect x="366.0" y="1195.76" width="718" height="243.8" fill="#ECF1EE" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="605.33" y1="1195.76" x2="605.33" y2="1439.56" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="844.67" y1="1195.76" x2="844.67" y2="1439.56" stroke="#A7C5B7" stroke-width="2.3"/>
+<line x1="725.0" y1="1187.23" x2="725.0" y2="1448.09" stroke="#A7C5B7" stroke-width="2.3"/>
+<circle cx="725" cy="1195.76" r="5" fill="#A7C5B7"/>
+<circle cx="725" cy="1439.56" r="5" fill="#A7C5B7"/>
+<circle cx="414.11" cy="1239.64" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="432.11" y="1248.64" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">五号位</text>
+<circle cx="414.11" cy="1317.66" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="432.11" y="1326.66" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">六号位</text>
+<circle cx="414.11" cy="1395.68" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="432.11" y="1404.67" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">一号位</text>
+<circle cx="696.28" cy="1239.64" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="678.28" y="1248.64" font-size="26" font-weight="400" text-anchor="end" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">四号位</text>
+<circle cx="696.28" cy="1317.66" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="678.28" y="1326.66" font-size="26" font-weight="400" text-anchor="end" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">三号位</text>
+<circle cx="696.28" cy="1395.68" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
+<text x="678.28" y="1404.67" font-size="26" font-weight="400" text-anchor="end" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">二号位</text>
+<line x1="44" y1="1482.56" x2="1156" y2="1482.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1526.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　展示一个回合中的站位。各场地按版面调整比例，点位不代表固定战术。</text>
+<text x="44" y="1564.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　校园球赛站位示意（模拟数据）</text>
+</svg>

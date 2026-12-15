@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1304" viewBox="0 0 1200 1304" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>午后的一百杯，拿铁占四成</title>
+<desc>拿铁占 40%，美式占 26%，两类饮品合计占 66%。</desc>
+<rect width="1200" height="1304" fill="#F4F4F4"/>
+<text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">午后的一百杯，拿铁占四成</text>
+<text x="44" y="197.71" font-size="29" font-weight="600" text-anchor="start" fill="#323538">各类饮品的销量占比</text>
+<path d="M600.000 301.120 A387 387 0 0 1 827.473 1001.210 L756.956 904.152 A267.03 267.03 0 0 0 600.000 421.090 Z" fill="#004EA2" stroke="#F4F4F4" stroke-width="5"/>
+<path d="M827.473 1001.210 A387 387 0 0 1 273.245 895.485 L374.539 831.202 A267.03 267.03 0 0 0 756.956 904.152 Z" fill="#A8BECE" stroke="#F4F4F4" stroke-width="5"/>
+<path d="M273.245 895.485 A387 387 0 0 1 249.832 523.343 L358.384 574.424 A267.03 267.03 0 0 0 374.539 831.202 Z" fill="#E4B4AF" stroke="#F4F4F4" stroke-width="5"/>
+<path d="M249.832 523.343 A387 387 0 0 1 435.223 337.952 L486.304 446.504 A267.03 267.03 0 0 0 358.384 574.424 Z" fill="#C9C4D6" stroke="#F4F4F4" stroke-width="5"/>
+<path d="M435.223 337.952 A387 387 0 0 1 600.000 301.120 L600.000 421.090 A267.03 267.03 0 0 0 486.304 446.504 Z" fill="#A4CDC3" stroke="#F4F4F4" stroke-width="5"/>
+<path d="M514.051562889762 303.6087957961336 L507.7254088892622 275.30720969990995 L153.0 275.30720969990995" fill="none" stroke="#A4CDC3" stroke-width="2.5"/>
+<text x="143.0" y="264.34" font-size="29" font-weight="400" text-anchor="end" fill="#323538">其他</text>
+<text x="143.0" y="306.34" font-size="29" font-weight="600" text-anchor="end" fill="#323538">7.0%</text>
+<path d="M321.39992821249996 409.5199282125006 L300.89383155809 389.0138315580907 L153.0 389.0138315580907" fill="none" stroke="#C9C4D6" stroke-width="2.5"/>
+<text x="143.0" y="378.05" font-size="29" font-weight="400" text-anchor="end" fill="#323538">可可</text>
+<text x="143.0" y="420.05" font-size="29" font-weight="600" text-anchor="end" fill="#323538">11.0%</text>
+<path d="M206.77746899926103 712.8594646945497 L177.83469387484115 714.6803897608999 L153.0 714.6803897608999" fill="none" stroke="#E4B4AF" stroke-width="2.5"/>
+<text x="143.0" y="703.71" font-size="29" font-weight="400" text-anchor="end" fill="#323538">茶饮</text>
+<text x="143.0" y="745.71" font-size="29" font-weight="600" text-anchor="end" fill="#323538">16.0%</text>
+<path d="M526.1717620532246 1075.1411767871034 L520.7377039302386 1103.6275070582353 L153.0 1103.6275070582353" fill="none" stroke="#A8BECE" stroke-width="2.5"/>
+<text x="143.0" y="1092.66" font-size="29" font-weight="400" text-anchor="end" fill="#323538">美式</text>
+<text x="143.0" y="1134.66" font-size="29" font-weight="600" text-anchor="end" fill="#323538">26.0%</text>
+<path d="M974.7162674202905 566.3673042162707 L1002.2969063928499 557.4058113793972 L1047.0 557.4058113793972" fill="none" stroke="#004EA2" stroke-width="2.5"/>
+<text x="1057.0" y="546.44" font-size="29" font-weight="400" text-anchor="start" fill="#323538">拿铁</text>
+<text x="1057.0" y="588.44" font-size="29" font-weight="600" text-anchor="start" fill="#004EA2">40.0%</text>
+<text x="600.0" y="660.5" font-size="30" font-weight="400" text-anchor="middle" fill="#656A70">总杯数</text>
+<text x="600.0" y="751.03" font-size="72" font-weight="700" text-anchor="middle" fill="#323538">100</text>
+<line x1="44" y1="1186.56" x2="1156" y2="1186.56" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="1230.56" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　统计 14 时至 16 时售出的饮品，一杯只计入一种。</text>
+<text x="44" y="1268.78" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　校园咖啡店小票（模拟数据）</text>
+</svg>

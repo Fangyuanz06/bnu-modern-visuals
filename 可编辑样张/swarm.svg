@@ -1,169 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="852" viewBox="0 0 1200 852" role="img" lang="zh-CN">
-<title>单件零食售价集中在哪些区间？</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="852" viewBox="0 0 1200 852" role="img" lang="zh-CN" font-family="'Source Han Sans SC','思源黑体','Source Han Sans CN','思源黑体 CN','思源黑体 SC','Source Han Sans SC VF','Source Han Sans CN VF','思源黑体 VF','思源黑体 CN VF','Source Han Sans','Source Han Sans VF','Noto Sans CJK SC','Noto Sans SC','PingFang SC','Microsoft YaHei','微软雅黑',sans-serif" style="font-variant-numeric:tabular-nums">
+<title>哪两个价格带的零食最多？</title>
 <desc>每个点代表一款零食，横向位置表示售价，标出三款示例。</desc>
 <rect width="1200" height="852" fill="#F4F4F4"/>
-<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">售价（元／件，对数轴）</text>
-<line x1="44" y1="74" x2="1156" y2="74" stroke="#181A1C" stroke-width="4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">售价（元／件，对数轴）</text>
 <rect x="246.0" y="113" width="177.0" height="540.18" fill="#D9E7F6" opacity="0.6"/>
 <rect x="600.0" y="113" width="177.0" height="540.18" fill="#D9E7F6" opacity="0.6"/>
-<line x1="69.0" y1="113" x2="69.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="69.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">1</text>
-<line x1="246.0" y1="113" x2="246.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="246.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">2</text>
-<line x1="423.0" y1="113" x2="423.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="423.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">4</text>
-<line x1="600.0" y1="113" x2="600.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="600.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8</text>
-<line x1="777.0" y1="113" x2="777.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="777.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">16</text>
-<line x1="954.0" y1="113" x2="954.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="954.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">32</text>
-<line x1="1131.0" y1="113" x2="1131.0" y2="653.18" stroke="#DADDE0" stroke-width="1.8"/>
-<text x="1131.0" y="702.22" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">64</text>
+<line x1="69.0" y1="113" x2="69.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="69.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">1</text>
+<line x1="246.0" y1="113" x2="246.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="246.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">2</text>
+<line x1="423.0" y1="113" x2="423.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="423.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">4</text>
+<line x1="600.0" y1="113" x2="600.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="600.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">8</text>
+<line x1="777.0" y1="113" x2="777.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="777.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">16</text>
+<line x1="954.0" y1="113" x2="954.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="954.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">32</text>
+<line x1="1131.0" y1="113" x2="1131.0" y2="653.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="1131.0" y="702.22" font-size="29" font-weight="400" text-anchor="middle" fill="#323538">64</text>
 <line x1="349.54" y1="517.18" x2="349.54" y2="600.18" stroke="#656A70" stroke-width="1.8" stroke-dasharray="6 5"/>
-<text x="349.54" y="633.22" font-size="29" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">米饼  3</text>
+<text x="349.54" y="632.87" font-size="28" font-weight="600" text-anchor="middle" fill="#004EA2">米饼  3</text>
 <line x1="654.41" y1="494.59" x2="654.41" y2="600.18" stroke="#656A70" stroke-width="1.8" stroke-dasharray="6 5"/>
-<text x="654.41" y="633.22" font-size="29" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">果干  9.9</text>
+<text x="654.41" y="632.87" font-size="28" font-weight="600" text-anchor="middle" fill="#004EA2">果干  9.9</text>
 <line x1="896.02" y1="383.09" x2="896.02" y2="166" stroke="#656A70" stroke-width="1.8" stroke-dasharray="6 5"/>
-<text x="896.02" y="153.03" font-size="29" font-weight="700" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#004EA2">坚果  25.5</text>
-<circle cx="93.34" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="115.56" cy="374.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="154.92" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="172.54" cy="366.79" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="189.02" cy="384.24" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="219.1" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="219.1" cy="359.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="232.9" cy="402.72" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="246.0" cy="382.61" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="246.0" cy="358.61" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="258.46" cy="403.12" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="270.34" cy="382.27" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="270.34" cy="358.27" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="270.34" cy="423.98" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="287.18" cy="399.37" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="292.56" cy="373.2" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="297.82" cy="349.78" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="302.98" cy="417.43" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="302.98" cy="326.34" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="302.98" cy="441.43" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="308.04" cy="302.88" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="313.0" cy="385.78" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="322.63" cy="363.8" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="322.63" cy="455.21" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="327.32" cy="405.03" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="331.92" cy="341.67" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="331.92" cy="428.59" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="336.44" cy="318.1" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="340.88" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="340.88" cy="470.8" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="340.88" cy="294.51" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="340.88" cy="494.8" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="345.25" cy="270.91" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="360.71" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="444.89" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="517.18" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="247.3" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="541.18" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="223.3" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="565.18" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="357.91" cy="400.0" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="366.02" cy="422.59" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="366.02" cy="343.26" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="369.98" cy="379.26" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="373.88" cy="445.27" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="381.5" cy="324.92" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="388.9" cy="394.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="396.1" cy="371.12" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="409.9" cy="405.64" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="409.9" cy="351.49" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="413.24" cy="429.4" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="416.53" cy="328.42" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="423.0" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="423.0" cy="451.33" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="429.31" cy="308.1" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="441.47" cy="367.76" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="453.08" cy="388.77" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="458.69" cy="412.1" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="474.82" cy="378.61" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="479.98" cy="355.17" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="479.98" cy="423.18" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="494.86" cy="391.82" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="504.32" cy="369.76" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="508.92" cy="411.27" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="522.25" cy="385.72" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="526.54" cy="360.69" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="526.54" cy="427.57" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="539.0" cy="402.91" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="558.5" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="565.9" cy="360.26" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="583.52" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="593.53" cy="361.28" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="596.79" cy="403.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="600.0" cy="426.87" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="606.31" cy="340.96" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="615.48" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="624.34" cy="360.79" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="627.22" cy="404.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="630.08" cy="427.85" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="630.08" cy="337.48" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="632.9" cy="451.69" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="638.45" cy="314.99" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="643.88" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="643.88" cy="473.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="646.56" cy="292.4" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="651.82" cy="360.44" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="404.66" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="428.66" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="336.58" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="494.59" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="269.72" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="654.41" cy="518.59" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="656.98" cy="452.52" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="656.98" cy="245.86" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="662.04" cy="541.35" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="669.44" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="676.63" cy="360.19" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="681.32" cy="403.95" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="681.32" cy="427.95" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="692.67" cy="342.34" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="701.4" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="703.54" cy="413.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="703.54" cy="437.02" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="713.96" cy="362.64" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="723.98" cy="391.23" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="733.62" cy="413.21" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="739.23" cy="372.7" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="742.9" cy="348.99" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="742.9" cy="435.34" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="758.81" cy="386.58" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="773.79" cy="367.82" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="775.4" cy="403.92" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="777.0" cy="344.04" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="792.48" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="807.08" cy="364.04" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="819.54" cy="384.55" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="820.88" cy="408.51" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="833.98" cy="365.39" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="846.44" cy="385.9" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="858.32" cy="365.05" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="869.67" cy="391.93" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="880.54" cy="355.97" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="896.02" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="900.98" cy="406.57" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="919.9" cy="380.72" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="928.86" cy="402.98" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="936.67" cy="363.55" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="954.0" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="969.48" cy="364.75" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="984.08" cy="383.8" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="1004.52" cy="371.22" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="1046.67" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="1067.45" cy="371.08" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="1096.9" cy="383.09" r="9.6" fill="#004EA2" opacity="0.43"/>
-<circle cx="349.54" cy="517.18" r="10.56" fill="#004EA2" stroke="#181A1C" stroke-width="2.5"/>
-<circle cx="654.41" cy="494.59" r="10.56" fill="#004EA2" stroke="#181A1C" stroke-width="2.5"/>
-<circle cx="896.02" cy="383.09" r="10.56" fill="#004EA2" stroke="#181A1C" stroke-width="2.5"/>
-<line x1="44" y1="734.18" x2="1156" y2="734.18" stroke="#181A1C" stroke-width="2"/>
-<text x="44" y="778.18" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　每点代表一款零食。浅蓝带标出 2–4 元和 8–16 元区间，纵向只为错开相邻点。</text>
-<text x="44" y="816.4" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+<text x="896.02" y="152.69" font-size="28" font-weight="600" text-anchor="middle" fill="#004EA2">坚果  25.5</text>
+<circle cx="93.34" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="115.56" cy="374.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="154.92" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="172.54" cy="366.79" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="189.02" cy="384.24" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="219.1" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="219.1" cy="359.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="232.9" cy="402.72" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="246.0" cy="382.61" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="246.0" cy="358.61" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="258.46" cy="403.12" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="270.34" cy="382.27" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="270.34" cy="358.27" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="270.34" cy="423.98" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="287.18" cy="399.37" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="292.56" cy="373.2" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="297.82" cy="349.78" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="302.98" cy="417.43" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="302.98" cy="326.34" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="302.98" cy="441.43" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="308.04" cy="302.88" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="313.0" cy="385.78" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="322.63" cy="363.8" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="322.63" cy="455.21" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="327.32" cy="405.03" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="331.92" cy="341.67" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="331.92" cy="428.59" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="336.44" cy="318.1" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="340.88" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="340.88" cy="470.8" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="340.88" cy="294.51" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="340.88" cy="494.8" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="345.25" cy="270.91" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="360.71" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="444.89" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="517.18" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="247.3" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="541.18" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="223.3" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="565.18" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="357.91" cy="400.0" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="366.02" cy="422.59" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="366.02" cy="343.26" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="369.98" cy="379.26" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="373.88" cy="445.27" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="381.5" cy="324.92" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="388.9" cy="394.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="396.1" cy="371.12" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="409.9" cy="405.64" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="409.9" cy="351.49" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="413.24" cy="429.4" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="416.53" cy="328.42" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="423.0" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="423.0" cy="451.33" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="429.31" cy="308.1" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="441.47" cy="367.76" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="453.08" cy="388.77" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="458.69" cy="412.1" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="474.82" cy="378.61" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="479.98" cy="355.17" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="479.98" cy="423.18" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="494.86" cy="391.82" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="504.32" cy="369.76" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="508.92" cy="411.27" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="522.25" cy="385.72" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="526.54" cy="360.69" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="526.54" cy="427.57" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="539.0" cy="402.91" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="558.5" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="565.9" cy="360.26" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="583.52" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="593.53" cy="361.28" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="596.79" cy="403.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="600.0" cy="426.87" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="606.31" cy="340.96" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="615.48" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="624.34" cy="360.79" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="627.22" cy="404.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="630.08" cy="427.85" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="630.08" cy="337.48" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="632.9" cy="451.69" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="638.45" cy="314.99" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="643.88" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="643.88" cy="473.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="646.56" cy="292.4" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="651.82" cy="360.44" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="404.66" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="428.66" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="336.58" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="494.59" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="269.72" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="654.41" cy="518.59" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="656.98" cy="452.52" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="656.98" cy="245.86" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="662.04" cy="541.35" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="669.44" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="676.63" cy="360.19" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="681.32" cy="403.95" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="681.32" cy="427.95" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="692.67" cy="342.34" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="701.4" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="703.54" cy="413.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="703.54" cy="437.02" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="713.96" cy="362.64" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="723.98" cy="391.23" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="733.62" cy="413.21" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="739.23" cy="372.7" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="742.9" cy="348.99" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="742.9" cy="435.34" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="758.81" cy="386.58" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="773.79" cy="367.82" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="775.4" cy="403.92" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="777.0" cy="344.04" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="792.48" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="807.08" cy="364.04" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="819.54" cy="384.55" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="820.88" cy="408.51" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="833.98" cy="365.39" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="846.44" cy="385.9" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="858.32" cy="365.05" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="869.67" cy="391.93" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="880.54" cy="355.97" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="896.02" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="900.98" cy="406.57" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="919.9" cy="380.72" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="928.86" cy="402.98" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="936.67" cy="363.55" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="954.0" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="969.48" cy="364.75" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="984.08" cy="383.8" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="1004.52" cy="371.22" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="1046.67" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="1067.45" cy="371.08" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="1096.9" cy="383.09" r="8.16" fill="#004EA2" opacity="0.37"/>
+<circle cx="349.54" cy="517.18" r="8.64" fill="#004EA2" stroke="#323538" stroke-width="1.8"/>
+<circle cx="654.41" cy="494.59" r="8.64" fill="#004EA2" stroke="#323538" stroke-width="1.8"/>
+<circle cx="896.02" cy="383.09" r="8.64" fill="#004EA2" stroke="#323538" stroke-width="1.8"/>
+<line x1="44" y1="734.18" x2="1156" y2="734.18" stroke="#DFE2E5" stroke-width="1.8"/>
+<text x="44" y="778.18" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">注　每点代表一款零食。浅蓝带标出 2–4 元和 8–16 元区间，纵向只为错开相邻点。</text>
+<text x="44" y="816.4" font-size="26" font-weight="400" text-anchor="start" fill="#777B7F">来源　模拟数据，仅供排版演示</text>
 </svg>
