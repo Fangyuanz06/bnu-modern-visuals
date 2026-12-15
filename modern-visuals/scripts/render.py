@@ -907,8 +907,8 @@ def units(f,d):
 
 
 # Spatial comparisons. Geometry is shared, marks and annotations come from JSON.
-def panels(f, rows, pitch, minimum):
-    f.unit()
+def panels(f, rows, pitch, minimum, unit_limit=None):
+    f.unit(unit_limit)
     top = f.top + 55
     step = (f.end(top + pitch*len(rows)) - top) / len(rows)
     check(step >= minimum, "面板高度不足，请分图")
@@ -920,9 +920,34 @@ def panels(f, rows, pitch, minimum):
         yield row, cy, step
 
 
+def perimeter(points):
+    """Convex hull in screen coordinates, excluding collinear interior points."""
+    pts = sorted(set(points))
+    if len(pts) < 3:
+        return pts
+
+    def chain(order):
+        out = []
+        for x, y in order:
+            while len(out) >= 2:
+                (a, b), (c, e) = out[-2:]
+                if (c-a)*(y-b) > (e-b)*(x-a):
+                    break
+                out.pop()
+            out.append((x, y))
+        return out
+
+    return chain(pts)[:-1] + chain(reversed(pts))[:-1]
+
+
 def court(f, d):
     """The diagram is schematic. x and y are fractions of the full playing surface."""
-    for (_, sport, players), cy, step in panels(f, d["rows"], 304, 240):
+    outline_on = d.get("outline", False)
+    check(isinstance(outline_on, bool), "outline 需要布尔值")
+    if outline_on:
+        f.line(W-M-207, f.top+25, W-M-132, f.top+25, "focus", 2.6, "9 7")
+        f.text(W-M, f.top+25, "队形外缘", 27, "muted", "end")
+    for (_, sport, players), cy, step in panels(f, d["rows"], 304, 240, W-2*M-245 if outline_on else None):
         check(sport in ("futsal", "basket", "volley", "doubles") and players,
               "需指定场地类型和上场位置")
         f.text(M+20, cy+32, f"{len(players)} 人", 33, "focus", "start", 600)
@@ -969,6 +994,12 @@ def court(f, d):
             mark(0, .5, .355, .5)
             mark(.645, .5, 1, .5)
             mark(.5, -.035, .5, 1.035)
+        if outline_on:
+            outside = perimeter((x+w*number(a), y+h*number(b)) for a, b, _, _ in players)
+            if len(outside) >= 2:
+                path = "M" + " L".join(f"{px:.2f} {py:.2f}" for px, py in outside)
+                f.path(path+(" Z" if len(outside)>2 else ""), "none", stroke=f.c["focus"],
+                       stroke_width=2.6, stroke_opacity=.62, stroke_dasharray="9 7")
         for a, b, label, align in players:
             check(0 <= number(a) <= 1 and 0 <= number(b) <= 1 and
                   align in ("left", "right", "above", "below"), "检查球员坐标和标签方向")

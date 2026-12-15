@@ -3,6 +3,8 @@
 队友都站在哪儿？</title>
 <desc>从两人到六人，队员如何分布在场地上？羽毛球双打一前一后，排球场的六人则分成前后两排。</desc>
 <rect width="1200" height="1428" fill="#F4F4F4"/>
+<line x1="949" y1="41" x2="1024" y2="41" stroke="#004EA2" stroke-width="2.6" stroke-dasharray="9 7"/>
+<text x="1156" y="50.34" font-size="27" font-weight="400" text-anchor="end" fill="#656A70">队形外缘</text>
 <text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" fill="#323538">每个蓝点代表本方一名队员</text>
 <text x="64" y="209.46" font-size="36" font-weight="600" text-anchor="start" fill="#323538">羽毛球双打</text>
 <text x="64" y="266.42" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">2 人</text>
@@ -16,6 +18,7 @@
 <line x1="346.0" y1="223.0" x2="615.09" y2="223.0" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="834.91" y1="223.0" x2="1104.0" y2="223.0" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="725.0" y1="81.76" x2="725.0" y2="364.24" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M449.85 246.76 L641.62 178.12" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="449.85" cy="246.76" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="467.85" y="255.76" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">后场</text>
 <circle cx="641.62" cy="178.12" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -29,6 +32,7 @@
 <path d="M1023.0 409.52 H725 A125.16 117.48 0 0 0 725 644.48 H1023.0" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="987.24" y1="497.96" x2="987.24" y2="556.04" stroke="#A7C5B7" stroke-width="2.3"/>
 <circle cx="977.24" cy="527.0" r="10" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M522.36 534.92 L730.96 453.08 L862.08 582.44 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="522.36" cy="534.92" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="522.36" y="573.92" font-size="26" font-weight="400" text-anchor="middle" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">持球</text>
 <circle cx="730.96" cy="453.08" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -46,6 +50,7 @@
 <rect x="314.0" y="807.24" width="11" height="47.52" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <path d="M1125.0 754.44 Q1048.44 754.44 1048.44 831.0 T1125.0 907.56" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <rect x="1125.0" y="807.24" width="11" height="47.52" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M373.80 831.00 L645.00 751.80 L869.00 831.00 L645.00 910.20 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="373.8" cy="831.0" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="391.8" y="840.0" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">门将</text>
 <circle cx="549.0" cy="828.36" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -65,6 +70,7 @@
 <line x1="725.0" y1="993.76" x2="725.0" y2="1276.24" stroke="#A7C5B7" stroke-width="2.3"/>
 <circle cx="725" cy="1003.0" r="5" fill="#A7C5B7"/>
 <circle cx="725" cy="1267.0" r="5" fill="#A7C5B7"/>
+<path d="M414.11 1050.52 L696.28 1050.52 L696.28 1219.48 L414.11 1219.48 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="414.11" cy="1050.52" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="432.11" y="1059.52" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">五号位</text>
 <circle cx="414.11" cy="1135.0" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>

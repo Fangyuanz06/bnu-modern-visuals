@@ -1,14 +1,14 @@
-# bnu-modern-visuals
+# modern-visuals
 
-用于中文统计图的 Codex 技能和独立 SVG 绘图工具。以师大蓝 `#004EA2` 为主色，配中性浅灰 `#F4F4F4`。默认无标题，适合嵌入报告。也可输出居中宋体大标题海报。排版按数据行数收短，支持固定 3∶4。
+用于中文统计图的 Codex 技能和独立 SVG 绘图工具。以深蓝 `#004EA2` 为主色，配中性浅灰 `#F4F4F4`。默认无标题，适合嵌入报告。也可输出居中宋体大标题海报。排版按数据行数收短，支持固定 3∶4。
 
-[下载技能包](https://github.com/Fangyuanz06/bnu-modern-visuals/raw/main/bnu-modern-visuals.zip) · [下载离线手册](https://github.com/Fangyuanz06/bnu-modern-visuals/raw/main/图表设计手册.html) · [CC0 1.0](LICENSE)
+[下载技能包](./modern-visuals.zip?raw=true) · [下载离线手册](./图表设计手册.html?raw=true) · [CC0 1.0](LICENSE)
 
 ![球场站位、图书馆借阅榜和分面折线](图表预览.png)
 
 ## 看样张
 
-下载[图表设计手册](https://github.com/Fangyuanz06/bnu-modern-visuals/raw/main/图表设计手册.html)，在浏览器中打开本地 HTML 文件，即可离线切换 27 种图表的 28 个案例，选择包豪斯构成或轻量排版，以及无标题、小标题或大标题。支持灰度预览，以及 SVG、PNG 和 JSON 导出。所有样张均使用模拟数据。
+下载[图表设计手册](./图表设计手册.html?raw=true)，在浏览器中打开本地 HTML 文件，即可离线切换 27 种图表的 28 个案例，选择包豪斯构成或轻量排版，以及无标题、小标题或大标题。支持灰度预览，以及 SVG、PNG 和 JSON 导出。所有样张均使用模拟数据。
 
 | 比较任务 | 可编辑示例 |
 |---|---|
@@ -21,7 +21,7 @@
 | 比较两组差异 | [哑铃图](可编辑样张/pair.svg) · [差值区间](可编辑样张/interval.svg) |
 | 追踪时间与排名 | [分面折线](可编辑样张/facets.svg) · [排名变化](可编辑样张/rank.svg) · [事件折线](可编辑样张/events.svg) · [热力图](可编辑样张/heatmap.svg) |
 
-[全部大标题样张](大标题样张/) · [设计规范](bnu-modern-visuals/references/design.md) · [新图型的选图与迁移](bnu-modern-visuals/references/transfer.md)
+[全部大标题样张](大标题样张/) · [设计规范](modern-visuals/references/design.md) · [新图型的选图与迁移](modern-visuals/references/transfer.md)
 
 ## 读图时可以留意什么
 
@@ -31,23 +31,23 @@
 
 ## 在 Codex 中使用
 
-下载 [bnu-modern-visuals.zip](https://github.com/Fangyuanz06/bnu-modern-visuals/raw/main/bnu-modern-visuals.zip) 并解压，将包含 `SKILL.md` 的 `bnu-modern-visuals` 文件夹放入 `~/.codex/skills/`。若已设置 `CODEX_HOME`，放入其 `skills/` 目录。打开新会话后可这样调用。
+下载 [modern-visuals.zip](./modern-visuals.zip?raw=true) 并解压，将包含 `SKILL.md` 的 `modern-visuals` 文件夹放入 `~/.codex/skills/`。若已设置 `CODEX_HOME`，放入其 `skills/` 目录。升级时，若已安装过不同名称的旧版，请先将旧版移出技能目录，避免重复加载。打开新会话后可这样调用。
 
-> 请用 $bnu-modern-visuals 画一张五级同意度图，左侧用砖红表示不同意，右侧用师大蓝表示同意。保留各题有效人数并标明数据来源。
+> 请用 $modern-visuals 画一张五级同意度图，左侧用砖红表示不同意，右侧用深蓝色表示同意。保留各题有效人数并标明数据来源。
 
 ## 直接生成 SVG
 
 绘图脚本只需要 Python 3.9 或更高版本的标准库。在仓库根目录运行以下命令。
 
 ```sh
-python3 bnu-modern-visuals/scripts/render.py --example facets --mode poster generated/facets.svg
-python3 bnu-modern-visuals/scripts/render.py --examples generated/report
-python3 bnu-modern-visuals/scripts/render.py --mode poster --style editorial --examples generated/poster
+python3 modern-visuals/scripts/render.py --example facets --mode poster generated/facets.svg
+python3 modern-visuals/scripts/render.py --examples generated/report
+python3 modern-visuals/scripts/render.py --mode poster --style editorial --examples generated/poster
 ```
 
-将手册导出的单张图表 JSON 保存为 `one.json`，替换数据、图注和来源后运行 `python3 bnu-modern-visuals/scripts/render.py one.json generated/one.svg`。中文字体由查看设备提供。标题优先使用[思源宋体](https://github.com/adobe-fonts/source-han-serif)，正文优先使用[思源黑体](https://github.com/adobe-fonts/source-han-sans)。支持中文和英文的 SC、CN、VF 等族名与自定义别名，字体未随项目打包。
+将手册导出的单张图表 JSON 保存为 `one.json`，替换数据、图注和来源后运行 `python3 modern-visuals/scripts/render.py one.json generated/one.svg`。中文字体由查看设备提供。标题优先使用[思源宋体](https://github.com/adobe-fonts/source-han-serif)，正文优先使用[思源黑体](https://github.com/adobe-fonts/source-han-sans)。支持中文和英文的 SC、CN、VF 等族名与自定义别名，字体未随项目打包。
 
-[输入格式与统计口径](bnu-modern-visuals/references/render.md) · [配色参数](bnu-modern-visuals/assets/theme.json) · [模拟数据](bnu-modern-visuals/assets/examples.json)
+[输入格式与统计口径](modern-visuals/references/render.md) · [配色参数](modern-visuals/assets/theme.json) · [模拟数据](modern-visuals/assets/examples.json)
 
 ## 验证绘图结果
 

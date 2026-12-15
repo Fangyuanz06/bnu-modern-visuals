@@ -1,0 +1,5 @@
+interface:
+  display_name: "modern-visuals"
+  short_description: "用深蓝、居中宋体与几何构成绘制中文统计图、场地示意和流向图"
+  brand_color: "#004EA2"
+  default_prompt: "请用 $modern-visuals 将这组数据做成以深蓝为主色的图表，按数据关系选择图型，保留口径和来源。"

@@ -3,13 +3,13 @@
 可选工具，使用 Python 3.9 以上版本的标准库。下面的路径以本 Skill 目录为基准，实际工作把输入和输出放到项目目录。无需更换用户已有的绘图环境。
 
 ```sh
-python3 scripts/render.py --examples /tmp/bnu-charts
+python3 scripts/render.py --examples /tmp/modern-charts
 python3 scripts/render.py --example books --mode poster /tmp/books.svg
 python3 scripts/render.py --example facets --mode poster /tmp/facets.svg
 python3 scripts/render.py /tmp/one.json /tmp/one.svg
 python3 scripts/render.py /tmp/one.json /tmp/with-caption.svg --mode caption
 python3 scripts/render.py /tmp/one.json /tmp/poster.svg --mode poster
-python3 scripts/render.py --style editorial --mode poster --examples /tmp/bnu-editorial
+python3 scripts/render.py --style editorial --mode poster --examples /tmp/modern-editorial
 ```
 
 默认 `figure` 只画图形、读数、图例和来源。SVG 的 `<title>` 与 `<desc>` 保留可访问说明。`--mode caption` 加短图题。`--mode poster` 使用居中大宋体和可选副题，画布宽 1200，最高 1600，按内容密度收短。需要固定 3∶4 时在输入加 `"fixedPoster": true`。两版都保留中性浅灰纸面、宋体图题和黑体正文。`modern` 用几何符号和读数列帮助比较，`editorial` 减轻分组线和字重。输出路径与现有文件同名时会覆盖。
@@ -43,7 +43,7 @@ python3 scripts/render.py --style editorial --mode poster --examples /tmp/bnu-ed
 
 | type | 数据结构 | 适用边界 |
 |---|---|---|
-| `court` | 行为 `[项目, 场地, [[x, y, 角色, 方向], …]]`。场地代号 `futsal`、`basket`、`volley`、`doubles` | 左上角为 (0,0)，右下角为 (1,1)。方向取 left、right、above、below。按点计人数。站位和比例为示意 |
+| `court` | 行为 `[项目, 场地, [[x, y, 角色, 方向], …]]`。场地代号 `futsal`、`basket`、`volley`、`doubles` | 左上角为 (0,0)，右下角为 (1,1)。方向取 left、right、above、below。按点计人数。可设 `"outline": true` 用细虚线连接最外侧的队员。站位和比例为示意 |
 | `seats` | 行为 `[时点, ["1001","0100", …]]`，1 有人、0 空座 | 偶数行、偶数列，所有时点同一布局。每两排共桌，过道居中 |
 | `clock` | `start` 为首段起点小时数，行按时间顺序给 `[活动, 时长]`，可指定 `focus` | 0 ≤ 起点 < 24，合计 24 小时。当前直标版每段至少 1.5 小时，短段改用轨道图 |
 | `flow` | `labels` 为两期名。各行 `[原类别, 去向1人数, 去向2人数, …]`，去向顺序与行名顺序相同 | 同一批人，2–6 个类别。两期均须有足够人数容纳直标。带色按第一期分组 |

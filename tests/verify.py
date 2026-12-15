@@ -12,7 +12,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = "bnu-modern-visuals"
+SKILL = "modern-visuals"
 STYLES = ("modern", "editorial")
 MODES = ("figure", "caption", "poster")
 
@@ -105,6 +105,12 @@ def check_data(r, samples):
     for key in ("seats", "court"):
         dots = [el for el in render(key).findall("circle") if el.get("fill") == blue]
         require(len(dots) == (12+28+46 if key == "seats" else 2+3+5+6), "Spatial count")
+    require(r.perimeter([(0,0), (1,1), (2,2)]) == [(0,0), (2,2)], "Collinear team")
+    require(len(r.perimeter([(0,0), (1,1), (2,0), (0,2), (2,2)])) == 4, "Interior player")
+    for enabled, expected in [(True, 4), (False, 0)]:
+        court = render("court", outline=enabled)
+        outlines = [p for p in court.findall("path") if p.get("stroke-dasharray")]
+        require(len(outlines) == expected, "Optional formation outlines")
     require(any(t.text == "33.3%" for t in render("clock").findall("text")), "Clock share")
     require(any(t.text == "164" for t in render("waterfall").findall("text")), "Final balance")
     for (_, *obs), summary in zip(samples["violin"]["rows"], samples["box"]["rows"]):

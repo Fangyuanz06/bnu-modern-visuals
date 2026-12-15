@@ -5,6 +5,8 @@
 <rect width="1200" height="1600" fill="#F4F4F4"/>
 <text x="600.0" y="109.98" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">从双打到六人排球</text>
 <text x="600.0" y="216.66" font-size="84" font-weight="900" text-anchor="middle" font-family="'Source Han Serif SC','思源宋体','Source Han Serif CN','思源宋体 CN','思源宋体 SC','Source Han Serif SC VF','Source Han Serif CN VF','思源宋体 VF','思源宋体 CN VF','Source Han Serif','Source Han Serif VF','Noto Serif CJK SC','Noto Serif SC','Songti SC','STSong','SimSun','宋体',serif" fill="#393939">队友都站在哪儿？</text>
+<line x1="949" y1="294.36" x2="1024" y2="294.36" stroke="#004EA2" stroke-width="2.6" stroke-dasharray="9 7"/>
+<text x="1156" y="303.7" font-size="27" font-weight="400" text-anchor="end" fill="#656A70">队形外缘</text>
 <text x="44" y="304.39" font-size="29" font-weight="600" text-anchor="start" fill="#323538">每个蓝点代表本方一名队员</text>
 <text x="64" y="452.72" font-size="36" font-weight="600" text-anchor="start" fill="#323538">羽毛球双打</text>
 <text x="64" y="509.68" font-size="33" font-weight="600" text-anchor="start" fill="#004EA2">2 人</text>
@@ -18,6 +20,7 @@
 <line x1="346.0" y1="466.26" x2="615.09" y2="466.26" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="834.91" y1="466.26" x2="1104.0" y2="466.26" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="725.0" y1="335.83" x2="725.0" y2="596.69" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M449.85 488.20 L641.62 424.81" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="449.85" cy="488.2" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="467.85" y="497.2" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">后场</text>
 <circle cx="641.62" cy="424.81" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -31,6 +34,7 @@
 <path d="M1023.0 641.569 H725 A125.16 108.49099999999999 0 0 0 725 858.5509999999999 H1023.0" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <line x1="987.24" y1="723.24" x2="987.24" y2="776.88" stroke="#A7C5B7" stroke-width="2.3"/>
 <circle cx="977.24" cy="750.06" r="10" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M522.36 757.37 L730.96 681.80 L862.08 801.26 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="522.36" cy="757.37" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="522.36" y="796.37" font-size="26" font-weight="400" text-anchor="middle" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">持球</text>
 <circle cx="730.96" cy="681.8" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -48,6 +52,7 @@
 <rect x="314.0" y="1011.92" width="11" height="43.88" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <path d="M1125.0 963.1579999999999 Q1054.298 963.1579999999999 1054.298 1033.86 T1125.0 1104.562" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
 <rect x="1125.0" y="1011.92" width="11" height="43.88" fill="none" stroke="#A7C5B7" stroke-width="2.3"/>
+<path d="M373.80 1033.86 L645.00 960.72 L869.00 1033.86 L645.00 1107.00 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="373.8" cy="1033.86" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="391.8" y="1042.86" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">门将</text>
 <circle cx="549.0" cy="1031.42" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
@@ -67,6 +72,7 @@
 <line x1="725.0" y1="1187.23" x2="725.0" y2="1448.09" stroke="#A7C5B7" stroke-width="2.3"/>
 <circle cx="725" cy="1195.76" r="5" fill="#A7C5B7"/>
 <circle cx="725" cy="1439.56" r="5" fill="#A7C5B7"/>
+<path d="M414.11 1239.64 L696.28 1239.64 L696.28 1395.68 L414.11 1395.68 Z" fill="none" stroke="#004EA2" stroke-width="2.6" stroke-opacity="0.62" stroke-dasharray="9 7"/>
 <circle cx="414.11" cy="1239.64" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
 <text x="432.11" y="1248.64" font-size="26" font-weight="400" text-anchor="start" fill="#323538" stroke="#ECF1EE" stroke-width="6" stroke-linejoin="round" paint-order="stroke">五号位</text>
 <circle cx="414.11" cy="1317.66" r="12" fill="#004EA2" stroke="#ECF1EE" stroke-width="2"/>
