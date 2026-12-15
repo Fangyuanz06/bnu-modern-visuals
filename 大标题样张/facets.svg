@@ -1,0 +1,557 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" lang="zh-CN">
+<title>四个自习区的上座率</title>
+<desc>四个自习区从早到晚的上座率，蓝色折线标出各面板对应的自习区。</desc>
+<rect width="1200" height="1600" fill="#F4F4F4"/>
+<text x="44" y="96.32" font-size="70" font-weight="900" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">四个自习区的上座率</text>
+<text x="44" y="183.93" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">上座率（%）</text>
+<line x1="44" y1="203.9" x2="1156" y2="203.9" stroke="#181A1C" stroke-width="4"/>
+<text x="106.81" y="249.66" font-size="34" font-weight="800" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">一楼东区</text>
+<rect x="435.09" y="275.9" width="65.66" height="478.83" fill="#EAF0F8"/>
+<line x1="106.81" y1="275.9" x2="106.81" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="106.81" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8时</text>
+<line x1="238.12" y1="275.9" x2="238.12" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="238.12" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12时</text>
+<line x1="336.61" y1="275.9" x2="336.61" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="336.61" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">15时</text>
+<line x1="435.09" y1="275.9" x2="435.09" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="435.09" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18时</text>
+<line x1="566.4" y1="275.9" x2="566.4" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="566.4" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">22时</text>
+<line x1="106.81" y1="754.73" x2="566.4" y2="754.73" stroke="#181A1C" stroke-width="2.5"/>
+<text x="87.81" y="764.76" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
+<line x1="106.81" y1="635.02" x2="566.4" y2="635.02" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="645.06" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">25</text>
+<line x1="106.81" y1="515.31" x2="566.4" y2="515.31" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="525.35" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">50</text>
+<line x1="106.81" y1="395.61" x2="566.4" y2="395.61" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="405.64" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">75</text>
+<line x1="106.81" y1="275.9" x2="566.4" y2="275.9" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="285.93" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">100</text>
+<circle cx="106.81" cy="591.93" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="591.93" x2="139.64" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="524.89" x2="172.47" y2="467.43" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="467.43" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="467.43" x2="205.29" y2="433.91" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="433.91" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="433.91" x2="238.12" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="524.89" x2="270.95" y2="515.31" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="515.31" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="515.31" x2="303.78" y2="443.49" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="443.49" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="443.49" x2="336.61" y2="371.67" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="371.67" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="371.67" x2="369.44" y2="390.82" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="390.82" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="390.82" x2="402.26" y2="453.07" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="453.07" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="453.07" x2="435.09" y2="496.16" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="496.16" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="496.16" x2="467.92" y2="433.91" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="433.91" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="433.91" x2="500.75" y2="395.61" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="395.61" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="395.61" x2="533.58" y2="424.34" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="424.34" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="424.34" x2="566.4" y2="553.62" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="553.62" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="697.27" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="697.27" x2="139.64" y2="663.75" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="663.75" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="663.75" x2="172.47" y2="620.66" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="620.66" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="620.66" x2="205.29" y2="596.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="596.72" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="596.72" x2="238.12" y2="668.54" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="668.54" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="668.54" x2="270.95" y2="615.87" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="615.87" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="615.87" x2="303.78" y2="539.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="539.26" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="539.26" x2="336.61" y2="491.37" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="491.37" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="491.37" x2="369.44" y2="520.1" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="520.1" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="520.1" x2="402.26" y2="567.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="567.99" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="567.99" x2="435.09" y2="510.53" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="510.53" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="510.53" x2="467.92" y2="395.61" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="395.61" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="395.61" x2="500.75" y2="366.88" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="366.88" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="366.88" x2="533.58" y2="342.94" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="342.94" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="342.94" x2="566.4" y2="409.97" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="409.97" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="673.33" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="673.33" x2="139.64" y2="649.39" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="649.39" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="649.39" x2="172.47" y2="567.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="567.99" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="567.99" x2="205.29" y2="534.47" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="534.47" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="534.47" x2="238.12" y2="639.81" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="639.81" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="639.81" x2="270.95" y2="606.29" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="606.29" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="606.29" x2="303.78" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="524.89" x2="336.61" y2="477.01" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="477.01" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="477.01" x2="369.44" y2="496.16" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="496.16" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="496.16" x2="402.26" y2="577.56" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="577.56" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="577.56" x2="435.09" y2="615.87" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="615.87" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="615.87" x2="467.92" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="524.89" x2="500.75" y2="491.37" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="491.37" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="491.37" x2="533.58" y2="539.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="539.26" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="539.26" x2="566.4" y2="620.66" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="620.66" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="654.18" r="3.5" fill="#004EA2"/>
+<line x1="106.81" y1="654.18" x2="139.64" y2="582.35" stroke="#004EA2" stroke-width="7"/>
+<circle cx="139.64" cy="582.35" r="3.5" fill="#004EA2"/>
+<line x1="139.64" y1="582.35" x2="172.47" y2="520.1" stroke="#004EA2" stroke-width="7"/>
+<circle cx="172.47" cy="520.1" r="3.5" fill="#004EA2"/>
+<line x1="172.47" y1="520.1" x2="205.29" y2="486.59" stroke="#004EA2" stroke-width="7"/>
+<circle cx="205.29" cy="486.59" r="3.5" fill="#004EA2"/>
+<line x1="205.29" y1="486.59" x2="238.12" y2="572.77" stroke="#004EA2" stroke-width="7"/>
+<circle cx="238.12" cy="572.77" r="3.5" fill="#004EA2"/>
+<line x1="238.12" y1="572.77" x2="270.95" y2="563.2" stroke="#004EA2" stroke-width="7"/>
+<circle cx="270.95" cy="563.2" r="3.5" fill="#004EA2"/>
+<line x1="270.95" y1="563.2" x2="303.78" y2="453.07" stroke="#004EA2" stroke-width="7"/>
+<circle cx="303.78" cy="453.07" r="3.5" fill="#004EA2"/>
+<line x1="303.78" y1="453.07" x2="336.61" y2="424.34" stroke="#004EA2" stroke-width="7"/>
+<circle cx="336.61" cy="424.34" r="3.5" fill="#004EA2"/>
+<line x1="336.61" y1="424.34" x2="369.44" y2="453.07" stroke="#004EA2" stroke-width="7"/>
+<circle cx="369.44" cy="453.07" r="3.5" fill="#004EA2"/>
+<line x1="369.44" y1="453.07" x2="402.26" y2="496.16" stroke="#004EA2" stroke-width="7"/>
+<circle cx="402.26" cy="496.16" r="3.5" fill="#004EA2"/>
+<line x1="402.26" y1="496.16" x2="435.09" y2="462.64" stroke="#004EA2" stroke-width="7"/>
+<circle cx="435.09" cy="462.64" r="3.5" fill="#004EA2"/>
+<line x1="435.09" y1="462.64" x2="467.92" y2="381.24" stroke="#004EA2" stroke-width="7"/>
+<circle cx="467.92" cy="381.24" r="3.5" fill="#004EA2"/>
+<line x1="467.92" y1="381.24" x2="500.75" y2="333.36" stroke="#004EA2" stroke-width="7"/>
+<circle cx="500.75" cy="333.36" r="3.5" fill="#004EA2"/>
+<line x1="500.75" y1="333.36" x2="533.58" y2="362.09" stroke="#004EA2" stroke-width="7"/>
+<circle cx="533.58" cy="362.09" r="3.5" fill="#004EA2"/>
+<line x1="533.58" y1="362.09" x2="566.4" y2="438.7" stroke="#004EA2" stroke-width="7"/>
+<circle cx="566.4" cy="438.7" r="3.5" fill="#004EA2"/>
+<circle cx="566.4" cy="438.7" r="10" fill="#004EA2"/>
+<text x="672.4" y="249.66" font-size="34" font-weight="800" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">一楼西区</text>
+<rect x="1000.69" y="275.9" width="65.66" height="478.83" fill="#EAF0F8"/>
+<line x1="672.4" y1="275.9" x2="672.4" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="672.4" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8时</text>
+<line x1="803.72" y1="275.9" x2="803.72" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="803.72" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12时</text>
+<line x1="902.2" y1="275.9" x2="902.2" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="902.2" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">15时</text>
+<line x1="1000.69" y1="275.9" x2="1000.69" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="1000.69" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18时</text>
+<line x1="1132.0" y1="275.9" x2="1132.0" y2="754.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="1132.0" y="807.76" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">22时</text>
+<line x1="672.4" y1="754.73" x2="1132.0" y2="754.73" stroke="#181A1C" stroke-width="2.5"/>
+<line x1="672.4" y1="635.02" x2="1132.0" y2="635.02" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="515.31" x2="1132.0" y2="515.31" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="395.61" x2="1132.0" y2="395.61" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="275.9" x2="1132.0" y2="275.9" stroke="#DADDE0" stroke-width="1.8"/>
+<circle cx="672.4" cy="654.18" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="654.18" x2="705.23" y2="582.35" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="582.35" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="582.35" x2="738.06" y2="520.1" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="520.1" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="520.1" x2="770.89" y2="486.59" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="486.59" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="486.59" x2="803.72" y2="572.77" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="572.77" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="572.77" x2="836.55" y2="563.2" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="563.2" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="563.2" x2="869.37" y2="453.07" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="453.07" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="453.07" x2="902.2" y2="424.34" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="424.34" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="424.34" x2="935.03" y2="453.07" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="453.07" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="453.07" x2="967.86" y2="496.16" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="496.16" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="496.16" x2="1000.69" y2="462.64" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="462.64" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="462.64" x2="1033.52" y2="381.24" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="381.24" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="381.24" x2="1066.34" y2="333.36" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="333.36" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="333.36" x2="1099.17" y2="362.09" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="362.09" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="362.09" x2="1132.0" y2="438.7" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="438.7" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="697.27" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="697.27" x2="705.23" y2="663.75" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="663.75" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="663.75" x2="738.06" y2="620.66" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="620.66" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="620.66" x2="770.89" y2="596.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="596.72" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="596.72" x2="803.72" y2="668.54" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="668.54" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="668.54" x2="836.55" y2="615.87" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="615.87" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="615.87" x2="869.37" y2="539.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="539.26" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="539.26" x2="902.2" y2="491.37" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="491.37" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="491.37" x2="935.03" y2="520.1" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="520.1" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="520.1" x2="967.86" y2="567.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="567.99" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="567.99" x2="1000.69" y2="510.53" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="510.53" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="510.53" x2="1033.52" y2="395.61" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="395.61" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="395.61" x2="1066.34" y2="366.88" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="366.88" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="366.88" x2="1099.17" y2="342.94" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="342.94" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="342.94" x2="1132.0" y2="409.97" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="409.97" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="673.33" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="673.33" x2="705.23" y2="649.39" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="649.39" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="649.39" x2="738.06" y2="567.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="567.99" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="567.99" x2="770.89" y2="534.47" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="534.47" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="534.47" x2="803.72" y2="639.81" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="639.81" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="639.81" x2="836.55" y2="606.29" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="606.29" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="606.29" x2="869.37" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="524.89" x2="902.2" y2="477.01" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="477.01" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="477.01" x2="935.03" y2="496.16" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="496.16" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="496.16" x2="967.86" y2="577.56" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="577.56" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="577.56" x2="1000.69" y2="615.87" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="615.87" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="615.87" x2="1033.52" y2="524.89" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="524.89" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="524.89" x2="1066.34" y2="491.37" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="491.37" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="491.37" x2="1099.17" y2="539.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="539.26" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="539.26" x2="1132.0" y2="620.66" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="620.66" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="591.93" r="3.5" fill="#004EA2"/>
+<line x1="672.4" y1="591.93" x2="705.23" y2="524.89" stroke="#004EA2" stroke-width="7"/>
+<circle cx="705.23" cy="524.89" r="3.5" fill="#004EA2"/>
+<line x1="705.23" y1="524.89" x2="738.06" y2="467.43" stroke="#004EA2" stroke-width="7"/>
+<circle cx="738.06" cy="467.43" r="3.5" fill="#004EA2"/>
+<line x1="738.06" y1="467.43" x2="770.89" y2="433.91" stroke="#004EA2" stroke-width="7"/>
+<circle cx="770.89" cy="433.91" r="3.5" fill="#004EA2"/>
+<line x1="770.89" y1="433.91" x2="803.72" y2="524.89" stroke="#004EA2" stroke-width="7"/>
+<circle cx="803.72" cy="524.89" r="3.5" fill="#004EA2"/>
+<line x1="803.72" y1="524.89" x2="836.55" y2="515.31" stroke="#004EA2" stroke-width="7"/>
+<circle cx="836.55" cy="515.31" r="3.5" fill="#004EA2"/>
+<line x1="836.55" y1="515.31" x2="869.37" y2="443.49" stroke="#004EA2" stroke-width="7"/>
+<circle cx="869.37" cy="443.49" r="3.5" fill="#004EA2"/>
+<line x1="869.37" y1="443.49" x2="902.2" y2="371.67" stroke="#004EA2" stroke-width="7"/>
+<circle cx="902.2" cy="371.67" r="3.5" fill="#004EA2"/>
+<line x1="902.2" y1="371.67" x2="935.03" y2="390.82" stroke="#004EA2" stroke-width="7"/>
+<circle cx="935.03" cy="390.82" r="3.5" fill="#004EA2"/>
+<line x1="935.03" y1="390.82" x2="967.86" y2="453.07" stroke="#004EA2" stroke-width="7"/>
+<circle cx="967.86" cy="453.07" r="3.5" fill="#004EA2"/>
+<line x1="967.86" y1="453.07" x2="1000.69" y2="496.16" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1000.69" cy="496.16" r="3.5" fill="#004EA2"/>
+<line x1="1000.69" y1="496.16" x2="1033.52" y2="433.91" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1033.52" cy="433.91" r="3.5" fill="#004EA2"/>
+<line x1="1033.52" y1="433.91" x2="1066.34" y2="395.61" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1066.34" cy="395.61" r="3.5" fill="#004EA2"/>
+<line x1="1066.34" y1="395.61" x2="1099.17" y2="424.34" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1099.17" cy="424.34" r="3.5" fill="#004EA2"/>
+<line x1="1099.17" y1="424.34" x2="1132.0" y2="553.62" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1132.0" cy="553.62" r="3.5" fill="#004EA2"/>
+<circle cx="1132.0" cy="553.62" r="10" fill="#004EA2"/>
+<text x="106.81" y="888.49" font-size="34" font-weight="800" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">二楼东区</text>
+<rect x="435.09" y="914.73" width="65.66" height="478.83" fill="#EAF0F8"/>
+<line x1="106.81" y1="914.73" x2="106.81" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="106.81" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8时</text>
+<line x1="238.12" y1="914.73" x2="238.12" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="238.12" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12时</text>
+<line x1="336.61" y1="914.73" x2="336.61" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="336.61" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">15时</text>
+<line x1="435.09" y1="914.73" x2="435.09" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="435.09" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18时</text>
+<line x1="566.4" y1="914.73" x2="566.4" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="566.4" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">22时</text>
+<line x1="106.81" y1="1393.56" x2="566.4" y2="1393.56" stroke="#181A1C" stroke-width="2.5"/>
+<text x="87.81" y="1403.59" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">0</text>
+<line x1="106.81" y1="1273.85" x2="566.4" y2="1273.85" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="1283.89" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">25</text>
+<line x1="106.81" y1="1154.14" x2="566.4" y2="1154.14" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="1164.18" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">50</text>
+<line x1="106.81" y1="1034.44" x2="566.4" y2="1034.44" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="1044.47" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">75</text>
+<line x1="106.81" y1="914.73" x2="566.4" y2="914.73" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="87.81" y="924.76" font-size="29" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">100</text>
+<circle cx="106.81" cy="1293.01" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="1293.01" x2="139.64" y2="1221.18" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="1221.18" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="1221.18" x2="172.47" y2="1158.93" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="1158.93" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="1158.93" x2="205.29" y2="1125.42" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="1125.42" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="1125.42" x2="238.12" y2="1211.6" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="1211.6" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="1211.6" x2="270.95" y2="1202.03" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="1202.03" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="1202.03" x2="303.78" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="1091.9" x2="336.61" y2="1063.17" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="1063.17" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="1063.17" x2="369.44" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="1091.9" x2="402.26" y2="1134.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="1134.99" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="1134.99" x2="435.09" y2="1101.47" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="1101.47" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="1101.47" x2="467.92" y2="1020.07" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="1020.07" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="1020.07" x2="500.75" y2="972.19" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="972.19" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="972.19" x2="533.58" y2="1000.92" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="1000.92" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="1000.92" x2="566.4" y2="1077.53" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="1077.53" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="1230.76" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="1230.76" x2="139.64" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="1163.72" x2="172.47" y2="1106.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="1106.26" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="1106.26" x2="205.29" y2="1072.74" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="1072.74" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="1072.74" x2="238.12" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="1163.72" x2="270.95" y2="1154.14" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="1154.14" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="1154.14" x2="303.78" y2="1082.32" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="1082.32" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="1082.32" x2="336.61" y2="1010.5" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="1010.5" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="1010.5" x2="369.44" y2="1029.65" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="1029.65" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="1029.65" x2="402.26" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="1091.9" x2="435.09" y2="1134.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="1134.99" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="1134.99" x2="467.92" y2="1072.74" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="1072.74" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="1072.74" x2="500.75" y2="1034.44" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="1034.44" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="1034.44" x2="533.58" y2="1063.17" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="1063.17" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="1063.17" x2="566.4" y2="1192.45" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="1192.45" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="1312.16" r="1.5" fill="#BBC1C8"/>
+<line x1="106.81" y1="1312.16" x2="139.64" y2="1288.22" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="139.64" cy="1288.22" r="1.5" fill="#BBC1C8"/>
+<line x1="139.64" y1="1288.22" x2="172.47" y2="1206.82" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="172.47" cy="1206.82" r="1.5" fill="#BBC1C8"/>
+<line x1="172.47" y1="1206.82" x2="205.29" y2="1173.3" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="205.29" cy="1173.3" r="1.5" fill="#BBC1C8"/>
+<line x1="205.29" y1="1173.3" x2="238.12" y2="1278.64" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="238.12" cy="1278.64" r="1.5" fill="#BBC1C8"/>
+<line x1="238.12" y1="1278.64" x2="270.95" y2="1245.12" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="270.95" cy="1245.12" r="1.5" fill="#BBC1C8"/>
+<line x1="270.95" y1="1245.12" x2="303.78" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="303.78" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="303.78" y1="1163.72" x2="336.61" y2="1115.84" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="336.61" cy="1115.84" r="1.5" fill="#BBC1C8"/>
+<line x1="336.61" y1="1115.84" x2="369.44" y2="1134.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="369.44" cy="1134.99" r="1.5" fill="#BBC1C8"/>
+<line x1="369.44" y1="1134.99" x2="402.26" y2="1216.39" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="402.26" cy="1216.39" r="1.5" fill="#BBC1C8"/>
+<line x1="402.26" y1="1216.39" x2="435.09" y2="1254.7" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="435.09" cy="1254.7" r="1.5" fill="#BBC1C8"/>
+<line x1="435.09" y1="1254.7" x2="467.92" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="467.92" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="467.92" y1="1163.72" x2="500.75" y2="1130.2" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="500.75" cy="1130.2" r="1.5" fill="#BBC1C8"/>
+<line x1="500.75" y1="1130.2" x2="533.58" y2="1178.09" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="533.58" cy="1178.09" r="1.5" fill="#BBC1C8"/>
+<line x1="533.58" y1="1178.09" x2="566.4" y2="1259.49" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="566.4" cy="1259.49" r="1.5" fill="#BBC1C8"/>
+<circle cx="106.81" cy="1336.1" r="3.5" fill="#004EA2"/>
+<line x1="106.81" y1="1336.1" x2="139.64" y2="1302.58" stroke="#004EA2" stroke-width="7"/>
+<circle cx="139.64" cy="1302.58" r="3.5" fill="#004EA2"/>
+<line x1="139.64" y1="1302.58" x2="172.47" y2="1259.49" stroke="#004EA2" stroke-width="7"/>
+<circle cx="172.47" cy="1259.49" r="3.5" fill="#004EA2"/>
+<line x1="172.47" y1="1259.49" x2="205.29" y2="1235.55" stroke="#004EA2" stroke-width="7"/>
+<circle cx="205.29" cy="1235.55" r="3.5" fill="#004EA2"/>
+<line x1="205.29" y1="1235.55" x2="238.12" y2="1307.37" stroke="#004EA2" stroke-width="7"/>
+<circle cx="238.12" cy="1307.37" r="3.5" fill="#004EA2"/>
+<line x1="238.12" y1="1307.37" x2="270.95" y2="1254.7" stroke="#004EA2" stroke-width="7"/>
+<circle cx="270.95" cy="1254.7" r="3.5" fill="#004EA2"/>
+<line x1="270.95" y1="1254.7" x2="303.78" y2="1178.09" stroke="#004EA2" stroke-width="7"/>
+<circle cx="303.78" cy="1178.09" r="3.5" fill="#004EA2"/>
+<line x1="303.78" y1="1178.09" x2="336.61" y2="1130.2" stroke="#004EA2" stroke-width="7"/>
+<circle cx="336.61" cy="1130.2" r="3.5" fill="#004EA2"/>
+<line x1="336.61" y1="1130.2" x2="369.44" y2="1158.93" stroke="#004EA2" stroke-width="7"/>
+<circle cx="369.44" cy="1158.93" r="3.5" fill="#004EA2"/>
+<line x1="369.44" y1="1158.93" x2="402.26" y2="1206.82" stroke="#004EA2" stroke-width="7"/>
+<circle cx="402.26" cy="1206.82" r="3.5" fill="#004EA2"/>
+<line x1="402.26" y1="1206.82" x2="435.09" y2="1149.36" stroke="#004EA2" stroke-width="7"/>
+<circle cx="435.09" cy="1149.36" r="3.5" fill="#004EA2"/>
+<line x1="435.09" y1="1149.36" x2="467.92" y2="1034.44" stroke="#004EA2" stroke-width="7"/>
+<circle cx="467.92" cy="1034.44" r="3.5" fill="#004EA2"/>
+<line x1="467.92" y1="1034.44" x2="500.75" y2="1005.71" stroke="#004EA2" stroke-width="7"/>
+<circle cx="500.75" cy="1005.71" r="3.5" fill="#004EA2"/>
+<line x1="500.75" y1="1005.71" x2="533.58" y2="981.77" stroke="#004EA2" stroke-width="7"/>
+<circle cx="533.58" cy="981.77" r="3.5" fill="#004EA2"/>
+<line x1="533.58" y1="981.77" x2="566.4" y2="1048.8" stroke="#004EA2" stroke-width="7"/>
+<circle cx="566.4" cy="1048.8" r="3.5" fill="#004EA2"/>
+<circle cx="566.4" cy="1048.8" r="10" fill="#004EA2"/>
+<text x="672.4" y="888.49" font-size="34" font-weight="800" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">二楼西区</text>
+<rect x="1000.69" y="914.73" width="65.66" height="478.83" fill="#EAF0F8"/>
+<line x1="672.4" y1="914.73" x2="672.4" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="672.4" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8时</text>
+<line x1="803.72" y1="914.73" x2="803.72" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="803.72" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12时</text>
+<line x1="902.2" y1="914.73" x2="902.2" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="902.2" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">15时</text>
+<line x1="1000.69" y1="914.73" x2="1000.69" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="1000.69" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18时</text>
+<line x1="1132.0" y1="914.73" x2="1132.0" y2="1393.56" stroke="#DADDE0" stroke-width="1.8"/>
+<text x="1132.0" y="1446.59" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">22时</text>
+<line x1="672.4" y1="1393.56" x2="1132.0" y2="1393.56" stroke="#181A1C" stroke-width="2.5"/>
+<line x1="672.4" y1="1273.85" x2="1132.0" y2="1273.85" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="1154.14" x2="1132.0" y2="1154.14" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="1034.44" x2="1132.0" y2="1034.44" stroke="#DADDE0" stroke-width="1.8"/>
+<line x1="672.4" y1="914.73" x2="1132.0" y2="914.73" stroke="#DADDE0" stroke-width="1.8"/>
+<circle cx="672.4" cy="1293.01" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="1293.01" x2="705.23" y2="1221.18" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="1221.18" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="1221.18" x2="738.06" y2="1158.93" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="1158.93" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="1158.93" x2="770.89" y2="1125.42" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="1125.42" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="1125.42" x2="803.72" y2="1211.6" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="1211.6" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="1211.6" x2="836.55" y2="1202.03" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="1202.03" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="1202.03" x2="869.37" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="1091.9" x2="902.2" y2="1063.17" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="1063.17" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="1063.17" x2="935.03" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="1091.9" x2="967.86" y2="1134.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="1134.99" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="1134.99" x2="1000.69" y2="1101.47" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="1101.47" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="1101.47" x2="1033.52" y2="1020.07" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="1020.07" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="1020.07" x2="1066.34" y2="972.19" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="972.19" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="972.19" x2="1099.17" y2="1000.92" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="1000.92" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="1000.92" x2="1132.0" y2="1077.53" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="1077.53" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="1230.76" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="1230.76" x2="705.23" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="1163.72" x2="738.06" y2="1106.26" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="1106.26" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="1106.26" x2="770.89" y2="1072.74" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="1072.74" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="1072.74" x2="803.72" y2="1163.72" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="1163.72" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="1163.72" x2="836.55" y2="1154.14" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="1154.14" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="1154.14" x2="869.37" y2="1082.32" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="1082.32" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="1082.32" x2="902.2" y2="1010.5" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="1010.5" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="1010.5" x2="935.03" y2="1029.65" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="1029.65" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="1029.65" x2="967.86" y2="1091.9" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="1091.9" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="1091.9" x2="1000.69" y2="1134.99" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="1134.99" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="1134.99" x2="1033.52" y2="1072.74" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="1072.74" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="1072.74" x2="1066.34" y2="1034.44" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="1034.44" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="1034.44" x2="1099.17" y2="1063.17" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="1063.17" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="1063.17" x2="1132.0" y2="1192.45" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="1192.45" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="1336.1" r="1.5" fill="#BBC1C8"/>
+<line x1="672.4" y1="1336.1" x2="705.23" y2="1302.58" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="705.23" cy="1302.58" r="1.5" fill="#BBC1C8"/>
+<line x1="705.23" y1="1302.58" x2="738.06" y2="1259.49" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="738.06" cy="1259.49" r="1.5" fill="#BBC1C8"/>
+<line x1="738.06" y1="1259.49" x2="770.89" y2="1235.55" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="770.89" cy="1235.55" r="1.5" fill="#BBC1C8"/>
+<line x1="770.89" y1="1235.55" x2="803.72" y2="1307.37" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="803.72" cy="1307.37" r="1.5" fill="#BBC1C8"/>
+<line x1="803.72" y1="1307.37" x2="836.55" y2="1254.7" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="836.55" cy="1254.7" r="1.5" fill="#BBC1C8"/>
+<line x1="836.55" y1="1254.7" x2="869.37" y2="1178.09" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="869.37" cy="1178.09" r="1.5" fill="#BBC1C8"/>
+<line x1="869.37" y1="1178.09" x2="902.2" y2="1130.2" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="902.2" cy="1130.2" r="1.5" fill="#BBC1C8"/>
+<line x1="902.2" y1="1130.2" x2="935.03" y2="1158.93" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="935.03" cy="1158.93" r="1.5" fill="#BBC1C8"/>
+<line x1="935.03" y1="1158.93" x2="967.86" y2="1206.82" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="967.86" cy="1206.82" r="1.5" fill="#BBC1C8"/>
+<line x1="967.86" y1="1206.82" x2="1000.69" y2="1149.36" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1000.69" cy="1149.36" r="1.5" fill="#BBC1C8"/>
+<line x1="1000.69" y1="1149.36" x2="1033.52" y2="1034.44" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1033.52" cy="1034.44" r="1.5" fill="#BBC1C8"/>
+<line x1="1033.52" y1="1034.44" x2="1066.34" y2="1005.71" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1066.34" cy="1005.71" r="1.5" fill="#BBC1C8"/>
+<line x1="1066.34" y1="1005.71" x2="1099.17" y2="981.77" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1099.17" cy="981.77" r="1.5" fill="#BBC1C8"/>
+<line x1="1099.17" y1="981.77" x2="1132.0" y2="1048.8" stroke="#BBC1C8" stroke-width="3"/>
+<circle cx="1132.0" cy="1048.8" r="1.5" fill="#BBC1C8"/>
+<circle cx="672.4" cy="1312.16" r="3.5" fill="#004EA2"/>
+<line x1="672.4" y1="1312.16" x2="705.23" y2="1288.22" stroke="#004EA2" stroke-width="7"/>
+<circle cx="705.23" cy="1288.22" r="3.5" fill="#004EA2"/>
+<line x1="705.23" y1="1288.22" x2="738.06" y2="1206.82" stroke="#004EA2" stroke-width="7"/>
+<circle cx="738.06" cy="1206.82" r="3.5" fill="#004EA2"/>
+<line x1="738.06" y1="1206.82" x2="770.89" y2="1173.3" stroke="#004EA2" stroke-width="7"/>
+<circle cx="770.89" cy="1173.3" r="3.5" fill="#004EA2"/>
+<line x1="770.89" y1="1173.3" x2="803.72" y2="1278.64" stroke="#004EA2" stroke-width="7"/>
+<circle cx="803.72" cy="1278.64" r="3.5" fill="#004EA2"/>
+<line x1="803.72" y1="1278.64" x2="836.55" y2="1245.12" stroke="#004EA2" stroke-width="7"/>
+<circle cx="836.55" cy="1245.12" r="3.5" fill="#004EA2"/>
+<line x1="836.55" y1="1245.12" x2="869.37" y2="1163.72" stroke="#004EA2" stroke-width="7"/>
+<circle cx="869.37" cy="1163.72" r="3.5" fill="#004EA2"/>
+<line x1="869.37" y1="1163.72" x2="902.2" y2="1115.84" stroke="#004EA2" stroke-width="7"/>
+<circle cx="902.2" cy="1115.84" r="3.5" fill="#004EA2"/>
+<line x1="902.2" y1="1115.84" x2="935.03" y2="1134.99" stroke="#004EA2" stroke-width="7"/>
+<circle cx="935.03" cy="1134.99" r="3.5" fill="#004EA2"/>
+<line x1="935.03" y1="1134.99" x2="967.86" y2="1216.39" stroke="#004EA2" stroke-width="7"/>
+<circle cx="967.86" cy="1216.39" r="3.5" fill="#004EA2"/>
+<line x1="967.86" y1="1216.39" x2="1000.69" y2="1254.7" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1000.69" cy="1254.7" r="3.5" fill="#004EA2"/>
+<line x1="1000.69" y1="1254.7" x2="1033.52" y2="1163.72" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1033.52" cy="1163.72" r="3.5" fill="#004EA2"/>
+<line x1="1033.52" y1="1163.72" x2="1066.34" y2="1130.2" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1066.34" cy="1130.2" r="3.5" fill="#004EA2"/>
+<line x1="1066.34" y1="1130.2" x2="1099.17" y2="1178.09" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1099.17" cy="1178.09" r="3.5" fill="#004EA2"/>
+<line x1="1099.17" y1="1178.09" x2="1132.0" y2="1259.49" stroke="#004EA2" stroke-width="7"/>
+<circle cx="1132.0" cy="1259.49" r="3.5" fill="#004EA2"/>
+<circle cx="1132.0" cy="1259.49" r="10" fill="#004EA2"/>
+<line x1="44" y1="1482.56" x2="1156" y2="1482.56" stroke="#181A1C" stroke-width="2"/>
+<text x="44" y="1526.56" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　灰线为另外三个自习区，浅蓝色带标出 18 至 20 时。</text>
+<text x="44" y="1564.78" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+</svg>

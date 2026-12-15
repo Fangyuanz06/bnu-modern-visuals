@@ -1,0 +1,5 @@
+interface:
+  display_name: "bnu-modern-visuals"
+  short_description: "用师大蓝和包豪斯几何构成绘制中文统计图，突出数据比较、分布与直接标注"
+  brand_color: "#004EA2"
+  default_prompt: "请用 $bnu-modern-visuals 将这组数据做成师大蓝图表，按数据关系选择图型，保留口径和来源。"

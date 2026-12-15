@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1077" viewBox="0 0 1200 1077" role="img" lang="zh-CN">
+<title>不同时间的自习区上座率</title>
+<desc>每格为一天中某一时点的上座率，颜色越深，上座率越高。周三上午 8 时缺测。</desc>
+<rect width="1200" height="1077" fill="#F4F4F4"/>
+<text x="44" y="51.03" font-size="29" font-weight="600" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">上座率（%）</text>
+<rect x="656" y="21" width="97" height="25" fill="#E4EDF7"/>
+<rect x="756" y="21" width="97" height="25" fill="#B6D2EE"/>
+<text x="755" y="77.0" font-size="26" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20</text>
+<rect x="856" y="21" width="97" height="25" fill="#7EAFDF"/>
+<text x="855" y="77.0" font-size="26" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
+<rect x="956" y="21" width="97" height="25" fill="#286BAF"/>
+<text x="955" y="77.0" font-size="26" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">60</text>
+<rect x="1056" y="21" width="97" height="25" fill="#004EA2"/>
+<text x="1055" y="77.0" font-size="26" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">80</text>
+<line x1="44" y1="100" x2="1156" y2="100" stroke="#181A1C" stroke-width="4"/>
+<text x="220.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周一</text>
+<text x="364.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周二</text>
+<text x="508.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周三</text>
+<text x="652.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周四</text>
+<text x="796.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周五</text>
+<text x="940.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周六</text>
+<text x="1084.0" y="142.03" font-size="29" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">周日</text>
+<text x="126" y="226.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">8 时</text>
+<rect x="151.0" y="171.0" width="138.0" height="90.0" fill="#E4EDF7"/>
+<text x="220.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12</text>
+<rect x="295.0" y="171.0" width="138.0" height="90.0" fill="#E4EDF7"/>
+<text x="364.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">15</text>
+<rect x="439.0" y="171.0" width="138.0" height="90.0" fill="#DADDE0"/>
+<text x="508.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">—</text>
+<rect x="583.0" y="171.0" width="138.0" height="90.0" fill="#E4EDF7"/>
+<text x="652.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18</text>
+<rect x="727.0" y="171.0" width="138.0" height="90.0" fill="#E4EDF7"/>
+<text x="796.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">16</text>
+<rect x="871.0" y="171.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="940.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">27</text>
+<rect x="1015.0" y="171.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="1084.0" y="226.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">21</text>
+<text x="126" y="322.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">10 时</text>
+<rect x="151.0" y="267.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="220.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">32</text>
+<rect x="295.0" y="267.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="364.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">42</text>
+<rect x="439.0" y="267.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="508.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">39</text>
+<rect x="583.0" y="267.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="652.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">37</text>
+<rect x="727.0" y="267.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="796.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">41</text>
+<rect x="871.0" y="267.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="940.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">62</text>
+<rect x="1015.0" y="267.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="1084.0" y="322.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">68</text>
+<text x="126" y="418.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">12 时</text>
+<rect x="151.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="220.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">25</text>
+<rect x="295.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="364.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">29</text>
+<rect x="439.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="508.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">28</text>
+<rect x="583.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="652.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">24</text>
+<rect x="727.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="796.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">26</text>
+<rect x="871.0" y="363.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="940.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">39</text>
+<rect x="1015.0" y="363.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="1084.0" y="418.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">43</text>
+<text x="126" y="514.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">14 时</text>
+<rect x="151.0" y="459.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="220.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">49</text>
+<rect x="295.0" y="459.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="364.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">53</text>
+<rect x="439.0" y="459.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="508.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">66</text>
+<rect x="583.0" y="459.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="652.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">58</text>
+<rect x="727.0" y="459.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="796.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">48</text>
+<rect x="871.0" y="459.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="940.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">76</text>
+<rect x="1015.0" y="459.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="1084.0" y="514.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">83</text>
+<text x="126" y="610.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">16 时</text>
+<rect x="151.0" y="555.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="220.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">67</text>
+<rect x="295.0" y="555.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="364.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">72</text>
+<rect x="439.0" y="555.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="508.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">75</text>
+<rect x="583.0" y="555.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="652.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">73</text>
+<rect x="727.0" y="555.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="796.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">63</text>
+<rect x="871.0" y="555.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="940.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">81</text>
+<rect x="1015.0" y="555.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="1084.0" y="610.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">89</text>
+<text x="126" y="706.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">18 时</text>
+<rect x="151.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="220.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">43</text>
+<rect x="295.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="364.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">48</text>
+<rect x="439.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="508.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">52</text>
+<rect x="583.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="652.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">49</text>
+<rect x="727.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="796.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">40</text>
+<rect x="871.0" y="651.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="940.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">62</text>
+<rect x="1015.0" y="651.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="1084.0" y="706.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">58</text>
+<text x="126" y="802.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">20 时</text>
+<rect x="151.0" y="747.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="220.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">87</text>
+<rect x="295.0" y="747.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="364.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">85</text>
+<rect x="439.0" y="747.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="508.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">93</text>
+<rect x="583.0" y="747.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="652.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">88</text>
+<rect x="727.0" y="747.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="796.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">68</text>
+<rect x="871.0" y="747.0" width="138.0" height="90.0" fill="#286BAF"/>
+<text x="940.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">77</text>
+<rect x="1015.0" y="747.0" width="138.0" height="90.0" fill="#004EA2"/>
+<text x="1084.0" y="802.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#FFFFFF">86</text>
+<text x="126" y="898.73" font-size="31" font-weight="500" text-anchor="end" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">22 时</text>
+<rect x="151.0" y="843.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="220.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">42</text>
+<rect x="295.0" y="843.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="364.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">47</text>
+<rect x="439.0" y="843.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="508.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">55</text>
+<rect x="583.0" y="843.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="652.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">45</text>
+<rect x="727.0" y="843.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="796.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">28</text>
+<rect x="871.0" y="843.0" width="138.0" height="90.0" fill="#B6D2EE"/>
+<text x="940.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">34</text>
+<rect x="1015.0" y="843.0" width="138.0" height="90.0" fill="#7EAFDF"/>
+<text x="1084.0" y="898.73" font-size="31" font-weight="500" text-anchor="middle" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#181A1C">49</text>
+<line x1="44" y1="959.0" x2="1156" y2="959.0" stroke="#181A1C" stroke-width="2"/>
+<text x="44" y="1003.0" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">注　每个时点记录一次，分母为开放座位数。“—”代表缺测。</text>
+<text x="44" y="1041.22" font-size="26" font-weight="500" text-anchor="start" style="font-variant-numeric:tabular-nums" font-family="'Noto Sans CJK SC','Source Han Sans SC','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif" fill="#656A70">来源　模拟数据，仅供排版演示</text>
+</svg>
